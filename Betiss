@@ -1,0 +1,2777 @@
+betis/
+│
+├── index.html <!DOCTYPE html>  <html lang="fa" dir="rtl">  
+<head>  
+    <meta charset="UTF-8">  
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">  <title>مرکز خدمات آنلاین و کافی‌نت بتیس | انجام خدمات اینترنتی غیرحضوری</title>  
+
+<meta  
+    name="description"  
+    content="انجام خدمات اینترنتی، ثبت‌نام، استعلام، خدمات قضایی، خودرو، آموزشی، اداری، چاپ و طراحی به‌صورت غیرحضوری توسط مرکز خدمات آنلاین و کافی‌نت بتیس."  
+>  
+
+<meta  
+    name="keywords"  
+    content="کافی نت بتیس، خدمات اینترنتی، ثبت نام اینترنتی، خدمات ثنا، تعویض پلاک، ثبت نام کنکور، چاپ و تایپ"  
+>  
+
+<meta name="theme-color" content="#8b1830">  
+<meta name="robots" content="index, follow">  
+<meta name="author" content="مرکز خدمات آنلاین و کافی‌نت بتیس">  
+
+<meta property="og:locale" content="fa_IR">  
+<meta property="og:type" content="website">  
+<meta property="og:title" content="مرکز خدمات آنلاین و کافی‌نت بتیس">  
+<meta  
+    property="og:description"  
+    content="انجام خدمات اینترنتی و ثبت‌نام‌ها به‌صورت غیرحضوری، سریع و مطمئن."  
+>  
+<meta property="og:site_name" content="بتیس">  
+
+<link rel="preconnect" href="https://fonts.googleapis.com">  
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  
+
+<link  
+    href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap"  
+    rel="stylesheet"  
+>  
+
+<link  
+    rel="icon"  
+    type="image/svg+xml"  
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%238b1830'/%3E%3Cpath d='M18 45V19h18c8 0 12 4 12 10 0 4-2 7-6 8 4 1 6 4 6 8H37c0-3-2-5-6-5h-3v5H18zm10-15h7c2 0 3-1 3-3s-1-3-3-3h-7v6z' fill='%23fff'/%3E%3C/svg%3E"  
+>  
+
+<link rel="stylesheet" href="css/style.css">  
+
+<script>  
+    document.documentElement.classList.add("js");  
+</script>
+
+</head>  <body>  
+    <a class="skip-link" href="#main-content">رفتن به محتوای اصلی</a>  <div class="page-loader" id="pageLoader" aria-hidden="true">  
+    <div class="loader-mark"></div>  
+    <span>در حال آماده‌سازی بتیس...</span>  
+</div>  
+
+<!-- Header -->  
+<header class="site-header" id="siteHeader">  
+    <div class="container header-container">  
+        <a class="brand" href="#home" aria-label="صفحه اصلی بتیس">  
+            <span class="brand-logo" aria-hidden="true">  
+                <svg viewBox="0 0 64 64" role="img">  
+                    <rect x="3" y="3" width="58" height="58" rx="17"></rect>  
+                    <path d="M18 45V19h18c8 0 12 4 12 10 0 4-2 7-6 8 4 1 6 4 6 8H37c0-3-2-5-6-5h-3v5H18zm10-15h7c2 0 3-1 3-3s-1-3-3-3h-7v6z"></path>  
+                </svg>  
+            </span>  
+
+            <span class="brand-copy">  
+                <strong>بتیس</strong>  
+                <small>مرکز خدمات آنلاین و کافی‌نت</small>  
+            </span>  
+        </a>  
+
+        <nav class="desktop-nav" aria-label="منوی اصلی">  
+            <a href="#home">خانه</a>  
+            <a href="#services">خدمات</a>  
+            <a href="#benefits">درباره بتیس</a>  
+            <a href="#reviews">نظرات کاربران</a>  
+            <a href="#faq">سوالات متداول</a>  
+            <a href="#contact">ارتباط با ما</a>  
+        </nav>  
+
+        <div class="header-actions">  
+            <a class="button button-primary header-cta" href="#contact">  
+                ارائه خدمات  
+            </a>  
+
+            <button  
+                class="mobile-menu-button"  
+                id="mobileMenuButton"  
+                type="button"  
+                aria-label="باز کردن منو"  
+                aria-expanded="false"  
+                aria-controls="mobileMenu"  
+            >  
+                <span></span>  
+                <span></span>  
+                <span></span>  
+            </button>  
+        </div>  
+    </div>  
+
+    <nav class="mobile-menu" id="mobileMenu" aria-label="منوی موبایل" hidden>  
+        <div class="container mobile-menu-inner">  
+            <a href="#home">خانه</a>  
+            <a href="#services">خدمات</a>  
+            <a href="#benefits">درباره بتیس</a>  
+            <a href="#reviews">نظرات کاربران</a>  
+            <a href="#faq">سوالات متداول</a>  
+            <a href="#contact">ارتباط با ما</a>  
+            <a class="button button-primary" href="#contact">ارائه خدمات</a>  
+        </div>  
+    </nav>  
+</header>  
+
+<main id="main-content">  
+    <!-- Hero -->  
+    <section class="hero section" id="home">  
+        <div class="hero-pattern" aria-hidden="true"></div>  
+
+        <div class="container hero-grid">  
+            <div class="hero-content reveal">  
+                <div class="eyebrow">  
+                    <span></span>  
+                    خدمات غیرحضوری، سریع و مطمئن  
+                </div>  
+
+                <h1>همه خدمات اینترنتی، بدون مراجعه حضوری</h1>  
+
+                <p class="hero-description">  
+                    ثبت‌نام، استعلام، خدمات اداری، قضایی، خودرو، آموزشی،  
+                    چاپ و بسیاری از خدمات دیگر؛ سریع، مطمئن و غیرحضوری.  
+                </p>  
+
+                <div class="hero-actions">  
+                    <a class="button button-primary" href="#services">  
+                        مشاهده خدمات  
+                    </a>  
+
+                    <a class="button button-secondary" href="#contact">  
+                        ارائه خدمات  
+                    </a>  
+                </div>  
+
+                <ul class="hero-trust-list" aria-label="مزیت‌های خدمات بتیس">  
+                    <li>اعلام هزینه پیش از انجام کار</li>  
+                    <li>پشتیبانی تا پایان درخواست</li>  
+                    <li>پاسخگویی و راهنمایی</li>  
+                </ul>  
+            </div>  
+
+            <div class="hero-visual reveal" aria-hidden="true">  
+                <div class="persian-frame">  
+                    <div class="visual-orbit orbit-one"></div>  
+                    <div class="visual-orbit orbit-two"></div>  
+
+                    <div class="visual-card visual-card-main">  
+                        <span class="visual-icon">  
+                            <svg viewBox="0 0 24 24">  
+                                <path d="M20 7 10 17l-5-5"></path>  
+                            </svg>  
+                        </span>  
+                        <strong>درخواست شما ثبت شد</strong>  
+                        <small>پیگیری سریع و غیرحضوری</small>  
+                    </div>  
+
+                    <div class="visual-card visual-card-small visual-card-top">  
+                        <span>بدون مراجعه</span>  
+                        <strong>آنلاین</strong>  
+                    </div>  
+
+                    <div class="visual-card visual-card-small visual-card-bottom">  
+                        <span>همراه شما</span>  
+                        <strong>تا پایان کار</strong>  
+                    </div>  
+
+                    <svg class="column-symbol" viewBox="0 0 250 320">  
+                        <path d="M76 59h98"></path>  
+                        <path d="M64 75h122"></path>  
+                        <path d="M83 94h84"></path>  
+                        <path d="M101 94v135"></path>  
+                        <path d="M149 94v135"></path>  
+                        <path d="M89 229h72"></path>  
+                        <path d="M74 249h102"></path>  
+                        <path d="M61 270h128"></path>  
+                        <path d="M75 59c8-24 28-32 50-19 22-13 42-5 50 19"></path>  
+                    </svg>  
+                </div>  
+            </div>  
+        </div>  
+    </section>  
+
+    <!-- Benefits -->  
+    <section class="benefits section section-compact" id="benefits">  
+        <div class="container">  
+            <div class="section-heading reveal">  
+                <div>  
+                    <span class="section-kicker">چرا بتیس؟</span>  
+                    <h2>خدماتی ساده‌تر، سریع‌تر و مطمئن‌تر</h2>  
+                </div>  
+
+                <p>  
+                    بتیس با راهنمایی دقیق و پیگیری مستمر، انجام کارهای  
+                    اینترنتی شما را آسان‌تر می‌کند.  
+                </p>  
+            </div>  
+
+            <div class="benefit-grid">  
+                <article class="benefit-card reveal">  
+                    <span class="icon-box" aria-hidden="true">  
+                        <svg viewBox="0 0 24 24">  
+                            <path d="M3 11.5 12 4l9 7.5"></path>  
+                            <path d="M5 10.5V20h14v-9.5"></path>  
+                            <path d="M9 20v-6h6v6"></path>  
+                        </svg>  
+                    </span>  
+                    <h3>بدون مراجعه حضوری</h3>  
+                    <p>  
+                        بسیاری از خدمات شما بدون نیاز به مراجعه حضوری انجام  
+                        می‌شود.  
+                    </p>  
+                </article>  
+
+                <article class="benefit-card reveal">  
+                    <span class="icon-box" aria-hidden="true">  
+                        <svg viewBox="0 0 24 24">  
+                            <path d="M4 13v-2a8 8 0 0 1 16 0v2"></path>  
+                            <path d="M4 13h3v6H5a2 2 0 0 1-2-2v-2a2 2 0 0 1 1-2Z"></path>  
+                            <path d="M20 13h-3v6h2a2 2 0 0 0 2-2v-2a2 2 0 0 0-1-2Z"></path>  
+                        </svg>  
+                    </span>  
+                    <h3>پاسخگویی و پشتیبانی</h3>  
+                    <p>  
+                        از شروع درخواست تا پایان انجام کار همراه شما هستیم.  
+                    </p>  
+                </article>  
+
+                <article class="benefit-card reveal">  
+                    <span class="icon-box" aria-hidden="true">  
+                        <svg viewBox="0 0 24 24">  
+                            <circle cx="12" cy="12" r="9"></circle>  
+                            <path d="M12 7v5l3 2"></path>  
+                        </svg>  
+                    </span>  
+                    <h3>انجام سریع</h3>  
+                    <p>  
+                        مراحل خدمت شما در سریع‌ترین زمان ممکن پیگیری می‌شود.  
+                    </p>  
+                </article>  
+
+                <article class="benefit-card reveal">  
+                    <span class="icon-box" aria-hidden="true">  
+                        <svg viewBox="0 0 24 24">  
+                            <path d="M4 7h16v12H4z"></path>  
+                            <path d="M7 7V5h10v2"></path>  
+                            <path d="M8 13h8"></path>  
+                        </svg>  
+                    </span>  
+                    <h3>هزینه منصفانه</h3>  
+                    <p>  
+                        هزینه خدمات پیش از انجام کار به شما اعلام می‌شود.  
+                    </p>  
+                </article>  
+            </div>  
+        </div>  
+    </section>  
+
+    <!-- Search -->  
+    <section class="service-search-section section" id="service-search">  
+        <div class="container">  
+            <div class="search-panel reveal">  
+                <div class="search-copy">  
+                    <span class="section-kicker">جستجوی سریع</span>  
+                    <h2>چه خدمتی نیاز دارید؟</h2>  
+                    <p>نام خدمت موردنظر خود را جستجو کنید.</p>  
+                </div>  
+
+                <form class="search-form" id="serviceSearchForm" role="search">  
+                    <label class="sr-only" for="serviceSearch">  
+                        جستجوی خدمات  
+                    </label>  
+
+                    <div class="search-input-wrapper">  
+                        <svg aria-hidden="true" viewBox="0 0 24 24">  
+                            <circle cx="11" cy="11" r="7"></circle>  
+                            <path d="m20 20-4-4"></path>  
+                        </svg>  
+
+                        <input  
+                            id="serviceSearch"  
+                            type="search"  
+                            autocomplete="off"  
+                            placeholder="مثلاً ثبت‌نام کنکور، تعویض پلاک، گواهی عدم سوءپیشینه..."  
+                        >  
+
+                        <button  
+                            class="search-clear"  
+                            id="searchClear"  
+                            type="button"  
+                            aria-label="پاک کردن جستجو"  
+                            hidden  
+                        >  
+                            ×  
+                        </button>  
+                    </div>  
+
+                    <button class="button button-primary" type="submit">  
+                        جستجو  
+                    </button>  
+                </form>  
+
+                <div  
+                    class="search-status"  
+                    id="searchStatus"  
+                    role="status"  
+                    aria-live="polite"  
+                ></div>  
+
+                <div class="search-results" id="searchResults"></div>  
+            </div>  
+        </div>  
+    </section>  
+
+    <!-- Main Services -->  
+    <section class="services section" id="services">  
+        <div class="container">  
+            <div class="section-heading reveal">  
+                <div>  
+                    <span class="section-kicker">خدمات اصلی</span>  
+                    <h2>خدمات موردنیاز شما، یکجا و در دسترس</h2>  
+                </div>  
+
+                <p>  
+                    دسته‌بندی موردنظر را انتخاب کنید و برای دریافت راهنمایی  
+                    با بتیس در ارتباط باشید.  
+                </p>  
+            </div>  
+
+            <div class="services-grid" id="servicesGrid"></div>  
+        </div>  
+    </section>  
+
+    <!-- Specialist Services -->  
+    <section class="special-services section" id="special-services">  
+        <div class="container">  
+            <div class="special-panel">  
+                <div class="section-heading reveal">  
+                    <div>  
+                        <span class="section-kicker section-kicker-light">  
+                            طراحی و امور تخصصی  
+                        </span>  
+                        <h2>خدمات تخصصی بتیس</h2>  
+                    </div>  
+
+                    <p>  
+                        از طراحی سایت و تبلیغات تا آماده‌سازی فایل‌های اداری  
+                        و رزومه حرفه‌ای.  
+                    </p>  
+                </div>  
+
+                <div class="special-services-grid" id="specialServicesGrid"></div>  
+            </div>  
+        </div>  
+    </section>  
+
+    <!-- Steps -->  
+    <section class="process section" id="process">  
+        <div class="container">  
+            <div class="center-heading reveal">  
+                <span class="section-kicker">فرآیند دریافت خدمت</span>  
+                <h2>فقط در چهار مرحله ساده</h2>  
+                <p>  
+                    برای شروع، کافی است خدمت موردنظر خود را پیدا کرده و با  
+                    بتیس تماس بگیرید.  
+                </p>  
+            </div>  
+
+            <ol class="process-list">  
+                <li class="process-item reveal">  
+                    <span class="process-number">۱</span>  
+                    <div>  
+                        <h3>خدمت موردنظر را پیدا کنید</h3>  
+                        <p>  
+                            از جستجو یا دسته‌بندی‌ها خدمت موردنظر را پیدا کنید.  
+                        </p>  
+                    </div>  
+                </li>  
+
+                <li class="process-item reveal">  
+                    <span class="process-number">۲</span>  
+                    <div>  
+                        <h3>با بتیس تماس بگیرید</h3>  
+                        <p>  
+                            از طریق تماس یا پیام‌رسان درخواست خود را ارسال کنید.  
+                        </p>  
+                    </div>  
+                </li>  
+
+                <li class="process-item reveal">  
+                    <span class="process-number">۳</span>  
+                    <div>  
+                        <h3>مدارک موردنیاز را ارسال کنید</h3>  
+                        <p>  
+                            پس از راهنمایی کارشناسان، مدارک لازم را ارسال کنید.  
+                        </p>  
+                    </div>  
+                </li>  
+
+                <li class="process-item reveal">  
+                    <span class="process-number">۴</span>  
+                    <div>  
+                        <h3>انجام و پیگیری</h3>  
+                        <p>  
+                            بتیس مراحل انجام کار را پیگیری کرده و نتیجه را  
+                            اطلاع می‌دهد.  
+                        </p>  
+                    </div>  
+                </li>  
+            </ol>  
+        </div>  
+    </section>  
+
+    <!-- Reviews -->  
+    <section class="reviews section" id="reviews">  
+        <div class="container">  
+            <div class="section-heading reveal">  
+                <div>  
+                    <span class="section-kicker">اعتماد کاربران</span>  
+                    <h2>تجربه کاربران بتیس</h2>  
+                </div>  
+
+                <p>  
+                    نظر شما پس از ثبت برای بررسی ارسال می‌شود و پس از تأیید  
+                    مدیر نمایش داده خواهد شد.  
+                </p>  
+            </div>  
+
+            <div class="reviews-layout">  
+                <div class="reviews-list reveal" id="reviewsList"></div>  
+
+                <div class="review-form-card reveal">  
+                    <h3>نظر خود را ثبت کنید</h3>  
+                    <p>تجربه شما به انتخاب بهتر دیگر کاربران کمک می‌کند.</p>  
+
+                    <form id="reviewForm" novalidate>  
+                        <div class="form-group">  
+                            <label for="reviewName">نام شما</label>  
+                            <input  
+                                id="reviewName"  
+                                name="name"  
+                                type="text"  
+                                maxlength="50"  
+                                autocomplete="name"  
+                                required  
+                            >  
+                            <small class="field-error"></small>  
+                        </div>  
+
+                        <fieldset class="rating-fieldset">  
+                            <legend>امتیاز شما</legend>  
+
+                            <div class="star-rating" aria-label="انتخاب امتیاز">  
+                                <input type="radio" id="star5" name="rating" value="5">  
+                                <label for="star5" title="۵ ستاره">★</label>  
+
+                                <input type="radio" id="star4" name="rating" value="4">  
+                                <label for="star4" title="۴ ستاره">★</label>  
+
+                                <input type="radio" id="star3" name="rating" value="3">  
+                                <label for="star3" title="۳ ستاره">★</label>  
+
+                                <input type="radio" id="star2" name="rating" value="2">  
+                                <label for="star2" title="۲ ستاره">★</label>  
+
+                                <input type="radio" id="star1" name="rating" value="1">  
+                                <label for="star1" title="۱ ستاره">★</label>  
+                            </div>  
+
+                            <small class="field-error rating-error"></small>  
+                        </fieldset>  
+
+                        <div class="form-group">  
+                            <label for="reviewText">متن نظر</label>  
+                            <textarea  
+                                id="reviewText"  
+                                name="text"  
+                                rows="4"  
+                                maxlength="500"  
+                                required  
+                            ></textarea>  
+                            <div class="field-meta">  
+                                <small class="field-error"></small>  
+                                <small id="reviewCounter">۰ از ۵۰۰</small>  
+                            </div>  
+                        </div>  
+
+                        <button  
+                            class="button button-primary button-full"  
+                            id="reviewSubmit"  
+                            type="submit"  
+                        >  
+                            ثبت نظر  
+                        </button>  
+                    </form>  
+                </div>  
+            </div>  
+        </div>  
+    </section>  
+
+    <!-- FAQ -->  
+    <section class="faq section section-compact" id="faq">  
+        <div class="container faq-container">  
+            <div class="center-heading reveal">  
+                <span class="section-kicker">پاسخ به پرسش‌ها</span>  
+                <h2>سوالات متداول</h2>  
+            </div>  
+
+            <div class="faq-list reveal">  
+                <article class="faq-item">  
+                    <h3>  
+                        <button  
+                            class="faq-question"  
+                            type="button"  
+                            aria-expanded="false"  
+                            aria-controls="faq-answer-1"  
+                            id="faq-question-1"  
+                        >  
+                            <span>آیا برای دریافت خدمات بتیس نیاز به مراجعه حضوری دارم؟</span>  
+                            <span class="faq-sign" aria-hidden="true">+</span>  
+                        </button>  
+                    </h3>  
+                    <div  
+                        class="faq-answer"  
+                        id="faq-answer-1"  
+                        role="region"  
+                        aria-labelledby="faq-question-1"  
+                        hidden  
+                    >  
+                        <p>  
+                            خیر. بیشتر خدمات بتیس به‌صورت غیرحضوری انجام  
+                            می‌شود و می‌توانید درخواست خود را از طریق تماس یا  
+                            پیام‌رسان‌ها ارسال کنید.  
+                        </p>  
+                    </div>  
+                </article>  
+
+                <article class="faq-item">  
+                    <h3>  
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">  
+                            <span>چگونه می‌توانم درخواست خود را ثبت کنم؟</span>  
+                            <span class="faq-sign" aria-hidden="true">+</span>  
+                        </button>  
+                    </h3>  
+                    <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2" hidden>  
+                        <p>  
+                            کافی است خدمت موردنظر خود را در سایت پیدا کنید و  
+                            از طریق شماره‌های تماس یا آیدی پیام‌رسان بتیس،  
+                            درخواست خود را ارسال کنید. کارشناسان بتیس شما را  
+                            راهنمایی می‌کنند.  
+                        </p>  
+                    </div>  
+                </article>  
+
+                <article class="faq-item">  
+                    <h3>  
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-3" id="faq-question-3">  
+                            <span>مدارک موردنیاز را چگونه ارسال کنم؟</span>  
+                            <span class="faq-sign" aria-hidden="true">+</span>  
+                        </button>  
+                    </h3>  
+                    <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-question-3" hidden>  
+                        <p>  
+                            پس از مشخص شدن نوع خدمت، مدارک موردنیاز به شما  
+                            اعلام می‌شود و می‌توانید طبق راهنمایی کارشناسان،  
+                            مدارک را به‌صورت غیرحضوری ارسال کنید.  
+                        </p>  
+                    </div>  
+                </article>  
+
+                <article class="faq-item">  
+                    <h3>  
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-4" id="faq-question-4">  
+                            <span>هزینه انجام خدمات چقدر است؟</span>  
+                            <span class="faq-sign" aria-hidden="true">+</span>  
+                        </button>  
+                    </h3>  
+                    <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-question-4" hidden>  
+                        <p>  
+                            هزینه هر خدمت با توجه به نوع درخواست، مراحل انجام  
+                            و هزینه‌های سامانه یا سازمان مربوطه متفاوت است.  
+                            قبل از انجام کار، هزینه خدمت به شما اعلام می‌شود.  
+                        </p>  
+                    </div>  
+                </article>  
+
+                <article class="faq-item">  
+                    <h3>  
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-5" id="faq-question-5">  
+                            <span>آیا قبل از انجام کار می‌توانم مشاوره بگیرم؟</span>  
+                            <span class="faq-sign" aria-hidden="true">+</span>  
+                        </button>  
+                    </h3>  
+                    <div class="faq-answer" id="faq-answer-5" role="region" aria-labelledby="faq-question-5" hidden>  
+                        <p>  
+                            بله. اگر نمی‌دانید برای انجام کارتان به چه خدمتی  
+                            نیاز دارید، می‌توانید با بتیس تماس بگیرید تا  
+                            راهنمایی لازم را دریافت کنید.  
+                        </p>  
+                    </div>  
+                </article>  
+
+                <article class="faq-item">  
+                    <h3>  
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-6" id="faq-question-6">  
+                            <span>آیا می‌توانم وضعیت انجام درخواست خود را پیگیری کنم؟</span>  
+                            <span class="faq-sign" aria-hidden="true">+</span>  
+                        </button>  
+                    </h3>  
+                    <div class="faq-answer" id="faq-answer-6" role="region" aria-labelledby="faq-question-6" hidden>  
+                        <p>  
+                            بله. پس از ثبت درخواست، می‌توانید از طریق راه  
+                            ارتباطی تعیین‌شده با بتیس، وضعیت انجام کار خود را  
+                            پیگیری کنید.  
+                        </p>  
+                    </div>  
+                </article>  
+
+                <article class="faq-item">  
+                    <h3>  
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-7" id="faq-question-7">  
+                            <span>بتیس چه خدماتی ارائه می‌دهد؟</span>  
+                            <span class="faq-sign" aria-hidden="true">+</span>  
+                        </button>  
+                    </h3>  
+                    <div class="faq-answer" id="faq-answer-7" role="region" aria-labelledby="faq-question-7" hidden>  
+                        <p>  
+                            بتیس خدمات قضایی و ثنا، خودرو و راهور، مسکن و  
+                            املاک، خدمات آموزشی و دانشگاهی، مالی و اداری،  
+                            خدمات اصناف، چاپ و تایپ و همچنین طراحی سایت،  
+                            پوستر، کارت ویزیت و خدمات Word، Excel و  
+                            PowerPoint ارائه می‌دهد.  
+                        </p>  
+                    </div>  
+                </article>  
+
+                <article class="faq-item">  
+                    <h3>  
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-8" id="faq-question-8">  
+                            <span>آیا ثبت‌نام‌ها با اطلاعات خودم انجام می‌شود؟</span>  
+                            <span class="faq-sign" aria-hidden="true">+</span>  
+                        </button>  
+                    </h3>  
+                    <div class="faq-answer" id="faq-answer-8" role="region" aria-labelledby="faq-question-8" hidden>  
+                        <p>  
+                            بله. اطلاعات و مدارک موردنیاز از شما دریافت شده  
+                            و مراحل انجام خدمت بر اساس اطلاعات ارائه‌شده شما  
+                            انجام می‌شود.  
+                        </p>  
+                    </div>  
+                </article>  
+
+                <article class="faq-item">  
+                    <h3>  
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-9" id="faq-question-9">  
+                            <span>آیا بتیس خدمات چاپ و تایپ هم انجام می‌دهد؟</span>  
+                            <span class="faq-sign" aria-hidden="true">+</span>  
+                        </button>  
+                    </h3>  
+                    <div class="faq-answer" id="faq-answer-9" role="region" aria-labelledby="faq-question-9" hidden>  
+                        <p>  
+                            بله. خدماتی مانند چاپ و فنری جزوه، چاپ تراکت،  
+                            کارت ویزیت، عکس و همچنین تایپ ارائه می‌شود.  
+                        </p>  
+                    </div>  
+                </article>  
+
+                <article class="faq-item">  
+                    <h3>  
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-10" id="faq-question-10">  
+                            <span>آیا بتیس خدمات طراحی هم انجام می‌دهد؟</span>  
+                            <span class="faq-sign" aria-hidden="true">+</span>  
+                        </button>  
+                    </h3>  
+                    <div class="faq-answer" id="faq-answer-10" role="region" aria-labelledby="faq-question-10" hidden>  
+                        <p>  
+                            بله. طراحی سایت، کارت ویزیت، پوسترهای کاری و  
+                            تبلیغاتی و همچنین تهیه فایل‌های PowerPoint،  
+                            Word، Excel و رزومه‌نویسی حرفه‌ای از خدمات بتیس  
+                            است.  
+                        </p>  
+                    </div>  
+                </article>  
+
+                <article class="faq-item">  
+                    <h3>  
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-11" id="faq-question-11">  
+                            <span>چگونه با بتیس تماس بگیرم؟</span>  
+                            <span class="faq-sign" aria-hidden="true">+</span>  
+                        </button>  
+                    </h3>  
+                    <div class="faq-answer" id="faq-answer-11" role="region" aria-labelledby="faq-question-11" hidden>  
+                        <p>  
+                            می‌توانید با شماره‌های  
+                            <a href="tel:+989917355386">09917355386</a>  
+                            و  
+                            <a href="tel:+989032520602">09032520602</a>  
+                            تماس بگیرید یا از طریق آیدی  
+                            <bdi dir="ltr">@Betis_Online</bdi>  
+                            در پیام‌رسان‌ها با بتیس در ارتباط باشید.  
+                        </p>  
+                    </div>  
+                </article>  
+
+                <article class="faq-item">  
+                    <h3>  
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-12" id="faq-question-12">  
+                            <span>آدرس مرکز بتیس کجاست؟</span>  
+                            <span class="faq-sign" aria-hidden="true">+</span>  
+                        </button>  
+                    </h3>  
+                    <div class="faq-answer" id="faq-answer-12" role="region" aria-labelledby="faq-question-12" hidden>  
+                        <p>  
+                            بتیس در شهرک پرواز، بعد از کوچه ۱۵، داخل بازارچه  
+                            قرار دارد. با این حال، برای بسیاری از خدمات نیازی  
+                            به مراجعه حضوری ندارید.  
+                        </p>  
+                    </div>  
+                </article>  
+
+                <article class="faq-item">  
+                    <h3>  
+                        <button class="faq-question" type="button" aria-expanded="false" aria-controls="faq-answer-13" id="faq-question-13">  
+                            <span>اگر خدمت موردنظر من در سایت نبود چه کار کنم؟</span>  
+                            <span class="faq-sign" aria-hidden="true">+</span>  
+                        </button>  
+                    </h3>  
+                    <div class="faq-answer" id="faq-answer-13" role="region" aria-labelledby="faq-question-13" hidden>  
+                        <p>  
+                            اگر خدمت موردنظر خود را پیدا نکردید، با بتیس تماس  
+                            بگیرید. ممکن است امکان انجام یا راهنمایی درباره  
+                            آن خدمت وجود داشته باشد.  
+                        </p>  
+                    </div>  
+                </article>  
+            </div>  
+        </div>  
+    </section>  
+
+    <!-- Contact -->  
+    <section class="contact section" id="contact">  
+        <div class="container">  
+            <div class="contact-panel reveal">  
+                <div class="contact-intro">  
+                    <span class="section-kicker section-kicker-light">  
+                        شروع دریافت خدمات  
+                    </span>  
+
+                    <h2>برای دریافت خدمات با بتیس در ارتباط باشید</h2>  
+
+                    <p>  
+                        خدمت موردنظر خود را پیدا نکردید؟ یا برای انجام کارتان  
+                        نیاز به راهنمایی دارید؟ با ما تماس بگیرید.  
+                    </p>  
+
+                    <div class="selected-service" id="selectedService" hidden>  
+                        <span>خدمت انتخاب‌شده:</span>  
+                        <strong id="selectedServiceName"></strong>  
+                    </div>  
+                </div>  
+
+                <div class="contact-content">  
+                    <div class="phone-list">  
+                        <a class="phone-card" href="tel:+989917355386">  
+                            <span class="contact-icon" aria-hidden="true">  
+                                <svg viewBox="0 0 24 24">  
+                                    <path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-4-1-2 2c-4-2-7-5-9-9l2-2-1-4Z"></path>  
+                                </svg>  
+                            </span>  
+                            <span>  
+                                <small>شماره تماس اول</small>  
+                                <strong dir="ltr">0991 735 5386</strong>  
+                            </span>  
+                        </a>  
+
+                        <a class="phone-card" href="tel:+989032520602">  
+                            <span class="contact-icon" aria-hidden="true">  
+                                <svg viewBox="0 0 24 24">  
+                                    <path d="M7 3H4a1 1 0 0 0-1 1c0 9.4 7.6 17 17 17a1 1 0 0 0 1-1v-3l-4-1-2 2c-4-2-7-5-9-9l2-2-1-4Z"></path>  
+                                </svg>  
+                            </span>  
+                            <span>  
+                                <small>شماره تماس دوم</small>  
+                                <strong dir="ltr">0903 252 0602</strong>  
+                            </span>  
+                        </a>  
+                    </div>  
+
+                    <div class="messenger-card">  
+                        <span class="messenger-label">آیدی ارتباط با بتیس</span>  
+
+                        <div class="copy-id-row">  
+                            <bdi dir="ltr">@Betis_Online</bdi>  
+                            <button  
+                                class="copy-button"  
+                                id="copyIdButton"  
+                                type="button"  
+                                data-copy="@Betis_Online"  
+                            >  
+                                کپی  
+                            </button>  
+                        </div>  
+
+                        <small>  
+                            کانال اطلاع‌رسانی تلگرام و بله:  
+                            <bdi dir="ltr">@betis_online1</bdi>  
+                        </small>  
+
+                        <div class="social-links">  
+                            <a  
+                                class="social-link"  
+                                href="https://t.me/Betis_Online"  
+                                target="_blank"  
+                                rel="noopener noreferrer"  
+                                aria-label="پیام به بتیس در تلگرام"  
+                                data-tooltip="تلگرام"  
+                            >  
+                                <svg viewBox="0 0 24 24" aria-hidden="true">  
+                                    <path d="m21 4-3 16-6-4-3 3-1-5-5-2 18-8Z"></path>  
+                                    <path d="m8 14 9-7-6 9"></path>  
+                                </svg>  
+                            </a>  
+
+                            <a  
+                                class="social-link"  
+                                href="https://ble.ir/Betis_Online"  
+                                target="_blank"  
+                                rel="noopener noreferrer"  
+                                aria-label="پیام به بتیس در بله"  
+                                data-tooltip="بله"  
+                            >  
+                                <svg viewBox="0 0 24 24" aria-hidden="true">  
+                                    <rect x="3" y="3" width="18" height="18" rx="6"></rect>  
+                                    <path d="M8 8h5a4 4 0 0 1 0 8H8V8Z"></path>  
+                                    <path d="M8 12h5"></path>  
+                                </svg>  
+                            </a>  
+
+                            <button  
+                                class="social-link social-disabled"  
+                                type="button"  
+                                aria-label="واتساپ؛ لینک هنوز ثبت نشده است"  
+                                data-tooltip="واتساپ؛ به‌زودی"  
+                                data-unavailable="واتساپ"  
+                            >  
+                                <svg viewBox="0 0 24 24" aria-hidden="true">  
+                                    <path d="M20 11.5a8 8 0 0 1-12 7L4 20l1.5-4A8 8 0 1 1 20 11.5Z"></path>  
+                                    <path d="M9 8c1 4 3 6 7 7"></path>  
+                                </svg>  
+                            </button>  
+
+                            <button  
+                                class="social-link social-disabled"  
+                                type="button"  
+                                aria-label="اینستاگرام؛ لینک هنوز ثبت نشده است"  
+                                data-tooltip="اینستاگرام؛ به‌زودی"  
+                                data-unavailable="اینستاگرام"  
+                            >  
+                                <svg viewBox="0 0 24 24" aria-hidden="true">  
+                                    <rect x="3" y="3" width="18" height="18" rx="6"></rect>  
+                                    <circle cx="12" cy="12" r="4"></circle>  
+                                    <circle cx="17.5" cy="6.5" r="1"></circle>  
+                                </svg>  
+                            </button>  
+                        </div>  
+
+                        <a  
+                            class="button button-light button-full"  
+                            href="https://t.me/Betis_Online"  
+                            target="_blank"  
+                            rel="noopener noreferrer"  
+                        >  
+                            پیام به بتیس  
+                        </a>  
+                    </div>  
+                </div>  
+            </div>  
+        </div>  
+    </section>  
+
+    <!-- Address -->  
+    <section class="address section" id="address">  
+        <div class="container address-grid">  
+            <article class="address-card reveal">  
+                <span class="section-kicker">مراجعه حضوری</span>  
+                <h2>آدرس بتیس</h2>  
+
+                <address>  
+                    شهرک پرواز، بعد از کوچه ۱۵، داخل بازارچه  
+                </address>  
+
+                <p>  
+                    برای بسیاری از خدمات نیازی به مراجعه حضوری نیست. پیش از  
+                    مراجعه، با بتیس تماس بگیرید.  
+                </p>  
+
+                <a class="button button-secondary" href="tel:+989917355386">  
+                    تماس پیش از مراجعه  
+                </a>  
+            </article>  
+
+            <div  
+                class="map-placeholder reveal"  
+                role="img"  
+                aria-label="محل قرارگیری نقشه بتیس؛ نقشه در آینده اضافه می‌شود"  
+            >  
+                <div class="map-grid" aria-hidden="true"></div>  
+
+                <span class="map-pin" aria-hidden="true">  
+                    <svg viewBox="0 0 24 24">  
+                        <path d="M20 10c0 5-8 11-8 11S4 15 4 10a8 8 0 1 1 16 0Z"></path>  
+                        <circle cx="12" cy="10" r="2.5"></circle>  
+                    </svg>  
+                </span>  
+
+                <strong>موقعیت مرکز بتیس</strong>  
+                <small>فضای آماده برای اتصال نقشه واقعی</small>  
+            </div>  
+        </div>  
+    </section>  
+
+    <!-- Final CTA -->  
+    <section class="final-cta section section-compact">  
+        <div class="container">  
+            <div class="final-cta-panel reveal">  
+                <div>  
+                    <h2>کارهای اینترنتی‌تان را به بتیس بسپارید.</h2>  
+                    <p>  
+                        بدون رفت‌وآمد و اتلاف وقت؛ کافی است با ما تماس بگیرید.  
+                    </p>  
+                </div>  
+
+                <a class="button button-primary" href="#contact">  
+                    ارائه خدمات  
+                </a>  
+            </div>  
+        </div>  
+    </section>  
+</main>  
+
+<!-- Footer -->  
+<footer class="site-footer">  
+    <div class="container footer-grid">  
+        <div class="footer-brand">  
+            <a class="brand" href="#home" aria-label="رفتن به ابتدای سایت">  
+                <span class="brand-logo" aria-hidden="true">  
+                    <svg viewBox="0 0 64 64">  
+                        <rect x="3" y="3" width="58" height="58" rx="17"></rect>  
+                        <path d="M18 45V19h18c8 0 12 4 12 10 0 4-2 7-6 8 4 1 6 4 6 8H37c0-3-2-5-6-5h-3v5H18zm10-15h7c2 0 3-1 3-3s-1-3-3-3h-7v6z"></path>  
+                    </svg>  
+                </span>  
+
+                <span class="brand-copy">  
+                    <strong>بتیس</strong>  
+                    <small>مرکز خدمات آنلاین و کافی‌نت</small>  
+                </span>  
+            </a>  
+
+            <p>  
+                انجام کلیه ثبت‌نام‌ها، استعلام‌ها و خدمات اینترنتی و چاپ  
+                به‌صورت غیرحضوری، سریع و مطمئن.  
+            </p>  
+        </div>  
+
+        <div class="footer-column">  
+            <h3>دسترسی سریع</h3>  
+            <a href="#services">خدمات</a>  
+            <a href="#process">نحوه دریافت خدمات</a>  
+            <a href="#reviews">نظرات کاربران</a>  
+            <a href="#faq">سوالات متداول</a>  
+        </div>  
+
+        <div class="footer-column">  
+            <h3>خدمات</h3>  
+            <a href="#services">خدمات قضایی</a>  
+            <a href="#services">خدمات خودرو</a>  
+            <a href="#services">خدمات آموزشی</a>  
+            <a href="#special-services">طراحی و چاپ</a>  
+        </div>  
+
+        <div class="footer-column footer-contact">  
+            <h3>ارتباط با بتیس</h3>  
+            <a href="tel:+989917355386" dir="ltr">09917355386</a>  
+            <a href="tel:+989032520602" dir="ltr">09032520602</a>  
+            <a href="https://t.me/Betis_Online" target="_blank" rel="noopener noreferrer">  
+                <bdi dir="ltr">@Betis_Online</bdi>  
+            </a>  
+            <address>شهرک پرواز، بعد از کوچه ۱۵، داخل بازارچه</address>  
+        </div>  
+    </div>  
+
+    <div class="container footer-bottom">  
+        <p>  
+            © تمامی حقوق این وب‌سایت متعلق به مرکز خدمات آنلاین و کافی‌نت  
+            بتیس است.  
+        </p>  
+    </div>  
+</footer>  
+
+<button  
+    class="back-to-top"  
+    id="backToTop"  
+    type="button"  
+    aria-label="بازگشت به بالای صفحه"  
+    hidden  
+>  
+    <svg viewBox="0 0 24 24" aria-hidden="true">  
+        <path d="m6 15 6-6 6 6"></path>  
+    </svg>  
+</button>  
+
+<div  
+    class="toast"  
+    id="toast"  
+    role="status"  
+    aria-live="polite"  
+    aria-atomic="true"  
+></div>  
+
+<script src="js/main.js" defer></script>
+
+</body>  
+</html>
+│
+├── css/
+│   └── style.css /* =========================================
+   Betis Design System
+========================================= */
+
+:root {
+    --color-primary: #8b1830;
+    --color-primary-dark: #681022;
+    --color-primary-soft: #f7e9ec;
+    --color-gold: #b9914c;
+    --color-gold-soft: #ead8af;
+
+    --color-bg: #fcfaf6;
+    --color-surface: #ffffff;
+    --color-surface-soft: #f7f4ee;
+    --color-text: #24201f;
+    --color-text-soft: #6e6764;
+    --color-border: #e8e1d7;
+    --color-success: #376f50;
+    --color-error: #b32635;
+
+    --shadow-sm: 0 10px 30px rgba(49, 37, 34, 0.06);
+    --shadow-md: 0 18px 50px rgba(49, 37, 34, 0.1);
+    --shadow-primary: 0 14px 30px rgba(139, 24, 48, 0.2);
+
+    --radius-sm: 12px;
+    --radius-md: 20px;
+    --radius-lg: 30px;
+
+    --container: 1180px;
+    --header-height: 76px;
+
+    --transition: 180ms ease;
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: calc(var(--header-height) + 24px);
+}
+
+body {
+    margin: 0;
+    min-width: 320px;
+    overflow-x: hidden;
+    background: var(--color-bg);
+    color: var(--color-text);
+    font-family: "Vazirmatn", Tahoma, sans-serif;
+    font-size: 15px;
+    line-height: 1.85;
+    -webkit-font-smoothing: antialiased;
+}
+
+body.menu-open {
+    overflow: hidden;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button,
+a {
+    -webkit-tap-highlight-color: transparent;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+button {
+    color: inherit;
+}
+
+img,
+svg {
+    display: block;
+    max-width: 100%;
+}
+
+address {
+    font-style: normal;
+}
+
+::selection {
+    background: var(--color-primary);
+    color: #fff;
+}
+
+:focus-visible {
+    outline: 3px solid rgba(185, 145, 76, 0.55);
+    outline-offset: 3px;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+.container {
+    width: min(calc(100% - 32px), var(--container));
+    margin-inline: auto;
+}
+
+.section {
+    position: relative;
+    padding-block: 88px;
+}
+
+.section-compact {
+    padding-block: 64px;
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    padding: 0;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.skip-link {
+    position: fixed;
+    z-index: 9999;
+    top: 12px;
+    right: 12px;
+    padding: 10px 16px;
+    transform: translateY(-160%);
+    border-radius: 10px;
+    background: var(--color-primary);
+    color: #fff;
+}
+
+.skip-link:focus {
+    transform: translateY(0);
+}
+
+/* Loader */
+
+.page-loader {
+    position: fixed;
+    z-index: 5000;
+    inset: 0;
+    display: grid;
+    place-content: center;
+    justify-items: center;
+    gap: 14px;
+    background: var(--color-bg);
+    color: var(--color-text-soft);
+    transition:
+        opacity 300ms ease,
+        visibility 300ms ease;
+}
+
+.page-loader.is-hidden {
+    visibility: hidden;
+    opacity: 0;
+}
+
+.loader-mark {
+    width: 42px;
+    height: 42px;
+    border: 3px solid var(--color-border);
+    border-top-color: var(--color-primary);
+    border-radius: 50%;
+    animation: rotate 750ms linear infinite;
+}
+
+@keyframes rotate {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Shared typography */
+
+h1,
+h2,
+h3,
+p {
+    margin-top: 0;
+}
+
+h1,
+h2,
+h3 {
+    line-height: 1.45;
+}
+
+h1 {
+    margin-bottom: 22px;
+    font-size: clamp(2.25rem, 5vw, 4.35rem);
+    font-weight: 900;
+    letter-spacing: -0.045em;
+}
+
+h2 {
+    margin-bottom: 12px;
+    font-size: clamp(1.7rem, 3vw, 2.65rem);
+    font-weight: 900;
+    letter-spacing: -0.035em;
+}
+
+h3 {
+    font-size: 1.05rem;
+    font-weight: 800;
+}
+
+.section-kicker {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 8px;
+    color: var(--color-primary);
+    font-size: 0.82rem;
+    font-weight: 800;
+}
+
+.section-kicker::before {
+    width: 18px;
+    height: 2px;
+    content: "";
+    background: var(--color-gold);
+}
+
+.section-kicker-light {
+    color: var(--color-gold-soft);
+}
+
+.section-heading {
+    display: flex;
+    align-items: end;
+    justify-content: space-between;
+    gap: 40px;
+    margin-bottom: 36px;
+}
+
+.section-heading > p {
+    max-width: 520px;
+    margin-bottom: 4px;
+    color: var(--color-text-soft);
+}
+
+.center-heading {
+    max-width: 700px;
+    margin: 0 auto 42px;
+    text-align: center;
+}
+
+.center-heading .section-kicker {
+    justify-content: center;
+}
+
+.center-heading p {
+    color: var(--color-text-soft);
+}
+
+/* Buttons */
+
+.button {
+    min-height: 48px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 21px;
+    border: 1px solid transparent;
+    border-radius: 13px;
+    cursor: pointer;
+    font-weight: 800;
+    line-height: 1.4;
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition),
+        background-color var(--transition),
+        border-color var(--transition);
+}
+
+.button:hover {
+    transform: translateY(-2px);
+}
+
+.button:active {
+    transform: translateY(0) scale(0.98);
+}
+
+.button-primary {
+    border-color: var(--color-primary);
+    background: var(--color-primary);
+    color: #fff;
+    box-shadow: var(--shadow-primary);
+}
+
+.button-primary:hover {
+    border-color: var(--color-primary-dark);
+    background: var(--color-primary-dark);
+}
+
+.button-secondary {
+    border-color: #d9cfc2;
+    background: rgba(255, 255, 255, 0.72);
+    color: var(--color-primary);
+}
+
+.button-secondary:hover {
+    border-color: var(--color-gold);
+    background: #fff;
+}
+
+.button-light {
+    background: #fff;
+    color: var(--color-primary);
+}
+
+.button-full {
+    width: 100%;
+}
+
+/* Header */
+
+.site-header {
+    position: sticky;
+    z-index: 1000;
+    top: 0;
+    border-bottom: 1px solid transparent;
+    background: rgba(252, 250, 246, 0.88);
+    backdrop-filter: blur(16px);
+    transition:
+        box-shadow var(--transition),
+        border-color var(--transition);
+}
+
+.site-header.is-scrolled {
+    border-color: rgba(232, 225, 215, 0.85);
+    box-shadow: 0 8px 30px rgba(40, 30, 28, 0.06);
+}
+
+.header-container {
+    min-height: var(--header-height);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 24px;
+}
+
+.brand {
+    display: inline-flex;
+    align-items: center;
+    gap: 11px;
+    flex-shrink: 0;
+}
+
+.brand-logo {
+    width: 45px;
+    height: 45px;
+}
+
+.brand-logo rect {
+    fill: var(--color-primary);
+}
+
+.brand-logo path {
+    fill: #fff;
+}
+
+.brand-copy {
+    display: grid;
+    line-height: 1.35;
+}
+
+.brand-copy strong {
+    color: var(--color-primary);
+    font-size: 1.15rem;
+    font-weight: 900;
+}
+
+.brand-copy small {
+    color: var(--color-text-soft);
+    font-size: 0.69rem;
+}
+
+.desktop-nav {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+}
+
+.desktop-nav a {
+    position: relative;
+    color: #514a47;
+    font-size: 0.86rem;
+    font-weight: 700;
+}
+
+.desktop-nav a::after {
+    position: absolute;
+    right: 0;
+    bottom: -8px;
+    width: 0;
+    height: 2px;
+    content: "";
+    background: var(--color-primary);
+    transition: width var(--transition);
+}
+
+.desktop-nav a:hover {
+    color: var(--color-primary);
+}
+
+.desktop-nav a:hover::after {
+    width: 100%;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.header-cta {
+    min-height: 42px;
+    padding: 9px 17px;
+    font-size: 0.84rem;
+}
+
+.mobile-menu-button {
+    width: 44px;
+    height: 44px;
+    display: none;
+    place-items: center;
+    align-content: center;
+    gap: 5px;
+    padding: 0;
+    border: 1px solid var(--color-border);
+    border-radius: 12px;
+    background: #fff;
+    cursor: pointer;
+}
+
+.mobile-menu-button span {
+    width: 20px;
+    height: 2px;
+    display: block;
+    border-radius: 10px;
+    background: var(--color-text);
+    transition: transform var(--transition), opacity var(--transition);
+}
+
+.mobile-menu-button.is-active span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+}
+
+.mobile-menu-button.is-active span:nth-child(2) {
+    opacity: 0;
+}
+
+.mobile-menu-button.is-active span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+}
+
+.mobile-menu {
+    border-top: 1px solid var(--color-border);
+    background: rgba(252, 250, 246, 0.98);
+}
+
+.mobile-menu-inner {
+    display: grid;
+    gap: 4px;
+    padding-block: 12px 20px;
+}
+
+.mobile-menu-inner > a:not(.button) {
+    min-height: 45px;
+    display: flex;
+    align-items: center;
+    padding-inline: 10px;
+    border-radius: 10px;
+    font-weight: 700;
+}
+
+.mobile-menu-inner > a:not(.button):hover {
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+}
+
+/* Hero */
+
+.hero {
+    min-height: calc(100vh - var(--header-height));
+    display: grid;
+    align-items: center;
+    overflow: hidden;
+    padding-block: 80px;
+}
+
+.hero::before {
+    position: absolute;
+    top: -180px;
+    right: -180px;
+    width: 540px;
+    height: 540px;
+    content: "";
+    border: 1px solid rgba(185, 145, 76, 0.22);
+    border-radius: 50%;
+}
+
+.hero-pattern {
+    position: absolute;
+    inset: 0;
+    opacity: 0.28;
+    background-image:
+        linear-gradient(30deg, transparent 49%, rgba(139, 24, 48, 0.05) 50%, transparent 51%),
+        linear-gradient(-30deg, transparent 49%, rgba(185, 145, 76, 0.06) 50%, transparent 51%);
+    background-size: 72px 72px;
+    mask-image: linear-gradient(to left, #000, transparent 65%);
+}
+
+.hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    align-items: center;
+    gap: 72px;
+}
+
+.eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: 9px;
+    margin-bottom: 18px;
+    padding: 7px 12px;
+    border: 1px solid #eadfd6;
+    border-radius: 999px;
+    background: rgba(255, 255, 255, 0.65);
+    color: var(--color-primary);
+    font-size: 0.8rem;
+    font-weight: 800;
+}
+
+.eyebrow span {
+    width: 7px;
+    height: 7px;
+    border-radius: 50%;
+    background: var(--color-gold);
+    box-shadow: 0 0 0 4px rgba(185, 145, 76, 0.12);
+}
+
+.hero-description {
+    max-width: 700px;
+    margin-bottom: 30px;
+    color: var(--color-text-soft);
+    font-size: clamp(1rem, 2vw, 1.15rem);
+}
+
+.hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.hero-trust-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    color: #625a57;
+    font-size: 0.82rem;
+}
+
+.hero-trust-list li {
+    display: flex;
+    align-items: center;
+    gap: 7px;
+}
+
+.hero-trust-list li::before {
+    width: 6px;
+    height: 6px;
+    content: "";
+    border-radius: 50%;
+    background: var(--color-gold);
+}
+
+.hero-visual {
+    position: relative;
+    min-height: 520px;
+}
+
+.persian-frame {
+    position: absolute;
+    inset: 20px;
+    overflow: hidden;
+    border: 1px solid rgba(185, 145, 76, 0.42);
+    border-radius: 46% 46% 28px 28px;
+    background:
+        linear-gradient(145deg, rgba(255, 255, 255, 0.93), rgba(247, 233, 236, 0.72));
+    box-shadow: var(--shadow-md);
+}
+
+.persian-frame::before,
+.persian-frame::after {
+    position: absolute;
+    inset-inline: 32px;
+    height: 8px;
+    content: "";
+    opacity: 0.5;
+    background:
+        repeating-linear-gradient(
+            90deg,
+            var(--color-gold) 0 7px,
+            transparent 7px 14px
+        );
+}
+
+.persian-frame::before {
+    top: 28px;
+}
+
+.persian-frame::after {
+    bottom: 28px;
+}
+
+.column-symbol {
+    position: absolute;
+    right: 50%;
+    bottom: 50px;
+    width: 250px;
+    transform: translateX(50%);
+    opacity: 0.18;
+    fill: none;
+    stroke: var(--color-primary);
+    stroke-width: 3;
+}
+
+.visual-orbit {
+    position: absolute;
+    border: 1px solid rgba(139, 24, 48, 0.12);
+    border-radius: 50%;
+}
+
+.orbit-one {
+    inset: 90px 40px 70px;
+}
+
+.orbit-two {
+    inset: 130px 85px 115px;
+    border-color: rgba(185, 145, 76, 0.25);
+}
+
+.visual-card {
+    position: absolute;
+    z-index: 2;
+    border: 1px solid rgba(232, 225, 215, 0.9);
+    background: rgba(255, 255, 255, 0.91);
+    box-shadow: var(--shadow-sm);
+    backdrop-filter: blur(10px);
+}
+
+.visual-card-main {
+    top: 50%;
+    right: 50%;
+    width: min(290px, calc(100% - 50px));
+    display: grid;
+    justify-items: center;
+    padding: 28px;
+    transform: translate(50%, -50%);
+    border-radius: 22px;
+    text-align: center;
+}
+
+.visual-card-main strong {
+    margin-top: 12px;
+    font-size: 1.05rem;
+}
+
+.visual-card-main small {
+    color: var(--color-text-soft);
+}
+
+.visual-icon {
+    width: 52px;
+    height: 52px;
+    display: grid;
+    place-items: center;
+    border-radius: 16px;
+    background: var(--color-primary);
+    color: #fff;
+}
+
+.visual-icon svg {
+    width: 26px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 2;
+}
+
+.visual-card-small {
+    display: grid;
+    padding: 14px 18px;
+    border-radius: 16px;
+}
+
+.visual-card-small span {
+    color: var(--color-text-soft);
+    font-size: 0.72rem;
+}
+
+.visual-card-small strong {
+    color: var(--color-primary);
+    font-size: 0.88rem;
+}
+
+.visual-card-top {
+    top: 105px;
+    right: 24px;
+}
+
+.visual-card-bottom {
+    bottom: 90px;
+    left: 24px;
+}
+
+/* Benefits */
+
+.benefits {
+    background: #fff;
+}
+
+.benefit-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+
+.benefit-card {
+    min-height: 220px;
+    padding: 24px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: var(--color-surface);
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition),
+        border-color var(--transition);
+}
+
+.benefit-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(185, 145, 76, 0.65);
+    box-shadow: var(--shadow-sm);
+}
+
+.icon-box {
+    width: 47px;
+    height: 47px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 20px;
+    border-radius: 14px;
+    background: var(--color-primary-soft);
+    color: var(--color-primary);
+}
+
+.icon-box svg {
+    width: 24px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 1.8;
+}
+
+.benefit-card h3 {
+    margin-bottom: 8px;
+}
+
+.benefit-card p {
+    margin-bottom: 0;
+    color: var(--color-text-soft);
+    font-size: 0.88rem;
+}
+
+/* Search */
+
+.service-search-section {
+    padding-bottom: 45px;
+}
+
+.search-panel {
+    position: relative;
+    overflow: hidden;
+    padding: clamp(26px, 5vw, 54px);
+    border: 1px solid #eadfd6;
+    border-radius: var(--radius-lg);
+    background: var(--color-surface);
+    box-shadow: var(--shadow-sm);
+}
+
+.search-panel::after {
+    position: absolute;
+    top: -110px;
+    left: -100px;
+    width: 250px;
+    height: 250px;
+    content: "";
+    border: 35px double rgba(139, 24, 48, 0.035);
+    transform: rotate(18deg);
+}
+
+.search-copy {
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+.search-copy p {
+    color: var(--color-text-soft);
+}
+
+.search-form {
+    position: relative;
+    z-index: 1;
+    max-width: 880px;
+    display: grid;
+    grid-template-columns: 1fr auto;
+    gap: 10px;
+    margin: 26px auto 0;
+}
+
+.search-input-wrapper {
+    position: relative;
+}
+
+.search-input-wrapper > svg {
+    position: absolute;
+    top: 50%;
+    right: 18px;
+    width: 22px;
+    transform: translateY(-50%);
+    fill: none;
+    stroke: var(--color-text-soft);
+    stroke-linecap: round;
+    stroke-width: 1.8;
+}
+
+.search-input-wrapper input {
+    width: 100%;
+    min-height: 56px;
+    padding: 12px 52px 12px 46px;
+    border: 1px solid var(--color-border);
+    border-radius: 15px;
+    background: #fbfaf8;
+    color: var(--color-text);
+    outline: none;
+    transition:
+        border-color var(--transition),
+        box-shadow var(--transition),
+        background var(--transition);
+}
+
+.search-input-wrapper input:focus {
+    border-color: var(--color-primary);
+    background: #fff;
+    box-shadow: 0 0 0 4px rgba(139, 24, 48, 0.08);
+}
+
+.search-clear {
+    position: absolute;
+    top: 50%;
+    left: 12px;
+    width: 32px;
+    height: 32px;
+    padding: 0;
+    transform: translateY(-50%);
+    border: 0;
+    border-radius: 9px;
+    background: var(--color-surface-soft);
+    cursor: pointer;
+    font-size: 1.35rem;
+}
+
+.search-status {
+    position: relative;
+    z-index: 1;
+    max-width: 880px;
+    min-height: 30px;
+    margin: 12px auto 0;
+    color: var(--color-text-soft);
+    font-size: 0.84rem;
+}
+
+.search-results {
+    position: relative;
+    z-index: 1;
+    max-width: 880px;
+    display: grid;
+    gap: 10px;
+    margin-inline: auto;
+}
+
+.search-result {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    padding: 16px 18px;
+    border: 1px solid var(--color-border);
+    border-radius: 14px;
+    background: #fff;
+}
+
+.search-result h3 {
+    margin-bottom: 3px;
+    font-size: 0.94rem;
+}
+
+.search-result p {
+    margin-bottom: 0;
+    color: var(--color-text-soft);
+    font-size: 0.78rem;
+}
+
+.search-result .button {
+    min-height: 40px;
+    flex-shrink: 0;
+    padding: 7px 14px;
+    font-size: 0.78rem;
+}
+
+.search-empty {
+    padding: 22px;
+    border: 1px dashed #d9cfc2;
+    border-radius: 14px;
+    background: var(--color-surface-soft);
+    color: var(--color-text-soft);
+    text-align: center;
+}
+
+/* Services */
+
+.services {
+    padding-top: 55px;
+}
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.service-card {
+    position: relative;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    padding: 28px;
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(49, 37, 34, 0.025);
+    transition:
+        transform var(--transition),
+        box-shadow var(--transition),
+        border-color var(--transition);
+}
+
+.service-card:hover {
+    transform: translateY(-5px);
+    border-color: rgba(185, 145, 76, 0.7);
+    box-shadow: var(--shadow-md);
+}
+
+.service-card::before {
+    position: absolute;
+    top: 0;
+    right: 28px;
+    left: 28px;
+    height: 3px;
+    content: "";
+    border-radius: 0 0 5px 5px;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        var(--color-gold),
+        transparent
+    );
+    opacity: 0;
+    transition: opacity var(--transition);
+}
+
+.service-card:hover::before {
+    opacity: 1;
+}
+
+.service-card-header {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-bottom: 16px;
+}
+
+.service-card-header .icon-box {
+    flex-shrink: 0;
+    margin: 0;
+}
+
+.service-card-header h3 {
+    margin: 0 
+<!doctype html>
+
+<html lang="fa" dir="rtl">  
+<head>  
+  <meta charset="utf-8">  
+  <meta name="viewport" content="width=device-width,initial-scale=1">  
+  <title>مرکز خدمات آنلاین و کافی‌نت بتیس | انجام خدمات اینترنتی غیرحضوری</title>  
+  <meta name="description" content="انجام خدمات اینترنتی، ثبت‌نام، استعلام، خدمات قضایی، خودرو، آموزشی، اداری، چاپ و طراحی به‌صورت غیرحضوری توسط مرکز خدمات آنلاین و کافی‌نت بتیس.">  
+  <meta name="theme-color" content="#861b32">  
+  <meta name="robots" content="index,follow">  
+  <meta property="og:locale" content="fa_IR">  
+  <meta property="og:type" content="website">  
+  <meta property="og:title" content="مرکز خدمات آنلاین و کافی‌نت بتیس">  
+  <meta property="og:description" content="خدمات اینترنتی غیرحضوری، سریع و مطمئن با پشتیبانی بتیس.">  
+  <link rel="preconnect" href="https://fonts.googleapis.com">  
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>  
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">  
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23861b32'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-size='39' fill='white'%3EB%3C/text%3E%3C/svg%3E">  
+  <link rel="stylesheet" href="css/style.css">  
+</head>  
+<body>  
+<a class="skip" href="#main">رفتن به محتوای اصلی</a>  <header class="header" id="header">  
+  <div class="container nav">  
+    <a class="brand" href="#home" aria-label="صفحه اصلی بتیس">  
+      <span class="logo">B</span>  
+      <span><b>بتیس</b><small>مرکز خدمات آنلاین و کافی‌نت</small></span>  
+    </a>  <nav class="desktop-menu" aria-label="منوی اصلی">  
+  <a href="#home">خانه</a><a href="#services">خدمات</a>  
+  <a href="#benefits">درباره بتیس</a><a href="#reviews">نظرات کاربران</a>  
+  <a href="#faq">سوالات متداول</a><a href="#contact">ارتباط با ما</a>  
+</nav>  
+
+<a class="btn primary head-cta" href="#contact">ارائه خدمات</a>  
+<button class="hamburger" id="menuBtn" aria-controls="mobileMenu" aria-expanded="false" aria-label="باز کردن منو">  
+  <i></i><i></i><i></i>  
+</button>
+
+  </div>    <nav class="mobile-menu" id="mobileMenu" hidden aria-label="منوی موبایل">  
+    <a href="#home">خانه</a><a href="#services">خدمات</a>  
+    <a href="#benefits">درباره بتیس</a><a href="#reviews">نظرات کاربران</a>  
+    <a href="#faq">سوالات متداول</a><a href="#contact">ارتباط با ما</a>  
+  </nav>  
+</header>  <main id="main">  
+  <section class="hero section" id="home">  
+    <div class="container hero-grid">  
+      <div class="reveal">  
+        <span class="eyebrow">خدمات غیرحضوری، سریع و مطمئن</span>  
+        <h1>همه خدمات اینترنتی، بدون مراجعه حضوری</h1>  
+        <p class="lead">ثبت‌نام، استعلام، خدمات اداری، قضایی، خودرو، آموزشی، چاپ و بسیاری از خدمات دیگر؛ سریع، مطمئن و غیرحضوری.</p>  
+        <div class="actions">  
+          <a class="btn primary" href="#services">مشاهده خدمات</a>  
+          <a class="btn secondary" href="#contact">ارائه خدمات</a>  
+        </div>  
+        <ul class="trust">  
+          <li>اعلام هزینه پیش از انجام کار</li>  
+          <li>پشتیبانی تا پایان درخواست</li>  
+          <li>پاسخگویی و مشاوره</li>  
+        </ul>  
+      </div>  <div class="hero-art reveal" aria-label="نماد انتزاعی خدمات آنلاین بتیس" role="img">  
+    <div class="arch">  
+      <svg viewBox="0 0 240 300" aria-hidden="true">  
+        <g fill="none" stroke="currentColor" stroke-width="3">  
+          <path d="M65 60h110M53 78h134M78 97h84M94 97v125M146 97v125M78 222h84M62 242h116M49 263h142"/>  
+          <path d="M65 60c9-27 33-32 55-17 22-15 46-10 55 17"/>  
+        </g>  
+      </svg>  
+      <div class="status"><span>✓</span><b>درخواست شما ثبت شد</b><small>پیگیری سریع و غیرحضوری</small></div>  
+      <div class="tag t1">بدون مراجعه</div><div class="tag t2">پشتیبانی تا پایان</div>  
+    </div>  
+  </div>  
+</div>
+
+  </section>    <section class="section white" id="benefits">  
+    <div class="container">  
+      <div class="heading reveal">  
+        <div><span class="kicker">چرا بتیس؟</span><h2>خدماتی ساده‌تر و مطمئن‌تر</h2></div>  
+        <p>بتیس با راهنمایی دقیق و پیگیری مستمر، انجام کارهای اینترنتی شما را آسان‌تر می‌کند.</p>  
+      </div>  
+      <div class="benefits">  
+        <article class="mini-card reveal"><i>⌂</i><h3>بدون مراجعه حضوری</h3><p>بسیاری از خدمات بدون نیاز به مراجعه حضوری انجام می‌شود.</p></article>  
+        <article class="mini-card reveal"><i>◌</i><h3>پاسخگویی و پشتیبانی</h3><p>از شروع درخواست تا پایان کار همراه شما هستیم.</p></article>  
+        <article class="mini-card reveal"><i>◷</i><h3>انجام سریع</h3><p>مراحل خدمت شما در سریع‌ترین زمان ممکن پیگیری می‌شود.</p></article>  
+        <article class="mini-card reveal"><i>≋</i><h3>هزینه منصفانه</h3><p>هزینه خدمات پیش از انجام کار به شما اعلام می‌شود.</p></article>  
+      </div>  
+    </div>  
+  </section>    <section class="section search-section" id="search">  
+    <div class="container">  
+      <div class="search-panel reveal">  
+        <span class="kicker">جستجوی سریع</span>  
+        <h2>چه خدمتی نیاز دارید؟</h2>  
+        <p>نام خدمت موردنظر خود را جستجو کنید.</p>  
+        <form class="search-form" id="searchForm" role="search">  
+          <label class="sr-only" for="searchInput">جستجوی خدمات</label>  
+          <div class="search-box">  
+            <span aria-hidden="true">⌕</span>  
+            <input id="searchInput" type="search" autocomplete="off" placeholder="مثلاً ثبت‌نام کنکور، تعویض پلاک، گواهی عدم سوءپیشینه...">  
+            <button type="button" id="clearSearch" aria-label="پاک کردن جستجو" hidden>×</button>  
+          </div>  
+          <button class="btn primary" type="submit">جستجو</button>  
+        </form>  
+        <div id="searchStatus" class="search-status" aria-live="polite"></div>  
+        <div id="searchResults" class="results"></div>  
+      </div>  
+    </div>  
+  </section>    <section class="section" id="services">  
+    <div class="container">  
+      <div class="heading reveal">  
+        <div><span class="kicker">خدمات اصلی</span><h2>خدمات موردنیاز شما، یکجا</h2></div>  
+        <p>دسته‌بندی موردنظر را بررسی کنید و برای دریافت راهنمایی با بتیس در ارتباط باشید.</p>  
+      </div>  
+      <div class="service-grid" id="serviceGrid"></div>  
+    </div>  
+  </section>    <section class="section special" id="special">  
+    <div class="container special-box">  
+      <div class="heading light reveal">  
+        <div><span class="kicker">طراحی و امور تخصصی</span><h2>خدمات تخصصی بتیس</h2></div>  
+        <p>از طراحی سایت و تبلیغات تا فایل‌های اداری و رزومه حرفه‌ای.</p>  
+      </div>  
+      <div class="special-grid" id="specialGrid"></div>  
+    </div>  
+  </section>    <section class="section white" id="process">  
+    <div class="container">  
+      <div class="center reveal"><span class="kicker">فرآیند دریافت خدمت</span><h2>فقط در چهار مرحله ساده</h2></div>  
+      <ol class="steps">  
+        <li class="reveal"><b>۱</b><h3>خدمت را پیدا کنید</h3><p>از جستجو یا دسته‌بندی‌ها خدمت موردنظر را پیدا کنید.</p></li>  
+        <li class="reveal"><b>۲</b><h3>با بتیس تماس بگیرید</h3><p>از طریق تماس یا پیام‌رسان درخواست خود را ارسال کنید.</p></li>  
+        <li class="reveal"><b>۳</b><h3>مدارک را ارسال کنید</h3><p>پس از راهنمایی، مدارک موردنیاز را غیرحضوری ارسال کنید.</p></li>  
+        <li class="reveal"><b>۴</b><h3>انجام و پیگیری</h3><p>بتیس مراحل کار را پیگیری کرده و نتیجه را اطلاع می‌دهد.</p></li>  
+      </ol>  
+    </div>  
+  </section>    <section class="section" id="reviews">  
+    <div class="container">  
+      <div class="heading reveal">  
+        <div><span class="kicker">اعتماد کاربران</span><h2>تجربه کاربران بتیس</h2></div>  
+        <p>نظرات جدید پس از بررسی و تأیید مدیر به‌صورت عمومی نمایش داده می‌شوند.</p>  
+      </div>  
+      <div class="review-layout">  
+        <div class="review-list reveal" id="reviewList"></div>  
+        <form class="review-form reveal" id="reviewForm" novalidate>  
+          <h3>نظر خود را ثبت کنید</h3>  
+          <label for="reviewName">نام</label>  
+          <input id="reviewName" maxlength="50" required>  
+          <fieldset>  
+            <legend>امتیاز ۱ تا ۵</legend>  
+            <div class="stars">  
+              <input id="s5" type="radio" name="rating" value="5"><label for="s5">★</label>  
+              <input id="s4" type="radio" name="rating" value="4"><label for="s4">★</label>  
+              <input id="s3" type="radio" name="rating" value="3"><label for="s3">★</label>  
+              <input id="s2" type="radio" name="rating" value="2"><label for="s2">★</label>  
+              <input id="s1" type="radio" name="rating" value="1"><label for="s1">★</label>  
+            </div>  
+          </fieldset>  
+          <label for="reviewText">متن نظر</label>  
+          <textarea id="reviewText" rows="4" maxlength="500" required></textarea>  
+          <small id="counter">۰ از ۵۰۰</small>  
+          <button class="btn primary" id="reviewSubmit" type="submit">ثبت نظر</button>  
+        </form>  
+      </div>  
+    </div>  
+  </section>    <section class="section white compact" id="faq">  
+    <div class="container narrow">  
+      <div class="center reveal"><span class="kicker">پاسخ به پرسش‌ها</span><h2>سوالات متداول</h2></div>  
+      <div class="faq-list reveal" id="faqList"></div>  
+    </div>  
+  </section>    <section class="section" id="contact">  
+    <div class="container">  
+      <div class="contact-box reveal">  
+        <div>  
+          <span class="kicker">شروع دریافت خدمات</span>  
+          <h2>برای دریافت خدمات با بتیس در ارتباط باشید</h2>  
+          <p>خدمت موردنظر خود را پیدا نکردید؟ یا نیاز به راهنمایی دارید؟ با ما تماس بگیرید.</p>  
+          <div class="selected" id="selectedService" hidden>خدمت انتخاب‌شده: <b id="selectedName"></b></div>  
+        </div>  <div class="contact-cards">  
+      <a class="phone" href="tel:+989917355386"><span>☎</span><small>شماره تماس اول</small><b dir="ltr">0991 735 5386</b></a>  
+      <a class="phone" href="tel:+989032520602"><span>☎</span><small>شماره تماس دوم</small><b dir="ltr">0903 252 0602</b></a>  
+      <div class="messenger">  
+        <small>آیدی ارتباط با بتیس</small>  
+        <div><b dir="ltr">@Betis_Online</b><button id="copyId" type="button">کپی</button></div>  
+        <p>کانال اطلاع‌رسانی: <b dir="ltr">@betis_online1</b></p>  
+        <div class="socials">  
+          <a href="https://t.me/Betis_Online" target="_blank" rel="noopener" title="تلگرام" aria-label="تلگرام">➤</a>  
+          <a href="https://ble.ir/Betis_Online" target="_blank" rel="noopener" title="بله" aria-label="بله">ب</a>  
+          <button type="button" data-unavailable="واتساپ" title="واتساپ؛ لینک ثبت نشده" aria-label="واتساپ؛ لینک ثبت نشده">◉</button>  
+          <button type="button" data-unavailable="اینستاگرام" title="اینستاگرام؛ لینک ثبت نشده" aria-label="اینستاگرام؛ لینک ثبت نشده">◎</button>  
+        </div>  
+        <a class="btn white-btn" href="https://t.me/Betis_Online" target="_blank" rel="noopener">پیام به بتیس</a>  
+      </div>  
+    </div>  
+  </div>  
+</div>
+
+  </section>    <section class="section white" id="address">  
+    <div class="container address-grid">  
+      <article class="address-card reveal">  
+        <span class="kicker">مراجعه حضوری</span><h2>آدرس بتیس</h2>  
+        <address>شهرک پرواز، بعد از کوچه ۱۵، داخل بازارچه</address>  
+        <p>برای بسیاری از خدمات نیازی به مراجعه حضوری نیست. پیش از مراجعه تماس بگیرید.</p>  
+        <a class="btn secondary" href="tel:+989917355386">تماس پیش از مراجعه</a>  
+      </article>  
+      <div class="map reveal" role="img" aria-label="فضای آماده برای افزودن نقشه بتیس">  
+        <span>⌖</span><b>موقعیت مرکز بتیس</b><small>فضای آماده اتصال نقشه واقعی</small>  
+      </div>  
+    </div>  
+  </section>    <section class="final-cta">  
+    <div class="container cta-box reveal">  
+      <div><h2>کارهای اینترنتی‌تان را به بتیس بسپارید.</h2><p>بدون رفت‌وآمد و اتلاف وقت؛ کافی است با ما تماس بگیرید.</p></div>  
+      <a class="btn primary" href="#contact">ارائه خدمات</a>  
+    </div>  
+  </section>  
+</main>  <footer>  
+  <div class="container footer-grid">  
+    <div><a class="brand" href="#home"><span class="logo">B</span><span><b>بتیس</b><small>مرکز خدمات آنلاین و کافی‌نت</small></span></a><p>انجام ثبت‌نام‌ها، استعلام‌ها و خدمات اینترنتی و چاپ به‌صورت غیرحضوری.</p></div>  
+    <div><h3>دسترسی سریع</h3><a href="#services">خدمات</a><a href="#process">نحوه دریافت خدمات</a><a href="#reviews">نظرات کاربران</a><a href="#faq">سوالات متداول</a></div>  
+    <div><h3>خدمات</h3><a href="#services">خدمات قضایی</a><a href="#services">خدمات خودرو</a><a href="#services">خدمات آموزشی</a><a href="#special">طراحی و چاپ</a></div>  
+    <div><h3>ارتباط</h3><a dir="ltr" href="tel:+989917355386">09917355386</a><a dir="ltr" href="tel:+989032520602">09032520602</a><a dir="ltr" href="https://t.me/Betis_Online">@Betis_Online</a><address>شهرک پرواز، بعد از کوچه ۱۵، داخل بازارچه</address></div>  
+  </div>  
+  <div class="container copyright">© تمامی حقوق این وب‌سایت متعلق به مرکز خدمات آنلاین و کافی‌نت بتیس است.</div>  
+</footer>  <button class="top" id="backTop" aria-label="بازگشت به بالا" hidden>↑</button>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>  
+<script src="js/main.js" defer></script>  
+</body>  
+</html>
+:root{
+--p:#861b32;--pd:#641023;--gold:#b58b43;--bg:#fcfaf6;--soft:#f5f0e8;
+--text:#282321;--muted:#716966;--line:#e7dfd4;--white:#fff;
+--shadow:0 18px 50px rgba(52,38,34,.09);--r:20px;--container:1180px
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;min-width:320px;overflow-x:hidden;background:var(--bg);color:var(--text);font:15px/1.85 Vazirmatn,Tahoma,sans-serif}
+body.menu-open{overflow:hidden}a{color:inherit;text-decoration:none}button,input,textarea{font:inherit}
+button{color:inherit}svg{display:block;max-width:100%}address{font-style:normal}
+::selection{background:var(--p);color:#fff}:focus-visible{outline:3px solid #d0aa68;outline-offset:3px}
+[hidden]{display:none!important}.container{width:min(calc(100% - 32px),var(--container));margin:auto}
+.section{padding:85px 0}.compact{padding:65px 0}.white{background:#fff}.narrow{max-width:900px}
+h1,h2,h3,p{margin-top:0}h1,h2,h3{line-height:1.45}
+h1{max-width:720px;margin-bottom:22px;font-size:clamp(2.2rem,5.5vw,4.4rem);font-weight:900;letter-spacing:-.05em}
+h2{margin-bottom:10px;font-size:clamp(1.65rem,3vw,2.55rem);font-weight:900;letter-spacing:-.035em}
+h3{font-size:1.03rem}.skip{position:fixed;z-index:9999;top:8px;right:8px;padding:8px 14px;transform:translateY(-150%);background:var(--p);color:#fff;border-radius:8px}.skip:focus{transform:none}
+.btn{min-height:48px;display:inline-flex;align-items:center;justify-content:center;padding:10px 21px;border:1px solid transparent;border-radius:13px;cursor:pointer;font-weight:800;transition:.2s}
+.btn:hover{transform:translateY(-2px)}.btn:active{transform:scale(.98)}
+.primary{background:var(--p);border-color:var(--p);color:#fff;box-shadow:0 12px 28px #861b3233}.primary:hover{background:var(--pd)}
+.secondary{background:#fff;border-color:#d7cbbd;color:var(--p)}.secondary:hover{border-color:var(--gold)}
+.kicker{display:inline-flex;align-items:center;gap:7px;margin-bottom:7px;color:var(--p);font-size:.8rem;font-weight:800}.kicker:before{content:"";width:18px;height:2px;background:var(--gold)}
+.heading{display:flex;align-items:end;justify-content:space-between;gap:35px;margin-bottom:35px}.heading>p{max-width:520px;margin-bottom:3px;color:var(--muted)}
+.center{text-align:center;margin:0 auto 38px}.center .kicker{justify-content:center}.lead{max-width:680px;color:var(--muted);font-size:1.08rem}
+
+/* Header */
+.header{position:sticky;z-index:1000;top:0;background:#fcfaf6eF;border-bottom:1px solid transparent;backdrop-filter:blur(15px);transition:.2s}
+.header.scrolled{border-color:var(--line);box-shadow:0 8px 25px #30231f0c}.nav{min-height:76px;display:flex;align-items:center;gap:28px}
+.brand{display:flex;align-items:center;gap:10px;flex-shrink:0}.logo{width:44px;height:44px;display:grid;place-items:center;border-radius:14px;background:var(--p);color:#fff;font:800 25px Georgia}
+.brand>span:last-child{display:grid;line-height:1.35}.brand b{color:var(--p);font-size:1.15rem}.brand small{color:var(--muted);font-size:.67rem}
+.desktop-menu{display:flex;gap:23px;margin:auto}.desktop-menu a{font-size:.84rem;font-weight:700}.desktop-menu a:hover{color:var(--p)}
+.head-cta{min-height:42px;padding:8px 16px;font-size:.82rem}.hamburger{width:44px;height:44px;display:none;align-content:center;gap:5px;padding:0 11px;border:1px solid var(--line);border-radius:11px;background:#fff}
+.hamburger i{height:2px;display:block;background:var(--text);transition:.2s}.hamburger.open i:first-child{transform:translateY(7px) rotate(45deg)}.hamburger.open i:nth-child(2){opacity:0}.hamburger.open i:last-child{transform:translateY(-7px) rotate(-45deg)}
+.mobile-menu{padding:8px 16px 18px;border-top:1px solid var(--line);background:var(--bg)}.mobile-menu a{min-height:44px;display:flex;align-items:center;padding:0 10px;border-radius:9px;font-weight:700}.mobile-menu a:hover{background:#f6e9ec;color:var(--p)}
+
+/* Hero */
+.hero{min-height:calc(100vh - 76px);display:grid;align-items:center;overflow:hidden}
+.hero:before{position:absolute;content:"";width:500px;height:500px;top:-150px;right:-160px;border:1px solid #b58b4340;border-radius:50%}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;align-items:center;gap:65px}
+.eyebrow{display:inline-flex;margin-bottom:18px;padding:6px 12px;border:1px solid #e7d9ce;border-radius:99px;background:#ffffffaa;color:var(--p);font-size:.79rem;font-weight:800}
+.actions{display:flex;flex-wrap:wrap;gap:11px;margin:27px 0}.trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin:0;padding:0;list-style:none;color:var(--muted);font-size:.8rem}.trust li:before{content:"•";margin-left:7px;color:var(--gold)}
+.hero-art{min-height:500px}.arch{position:relative;height:100%;min-height:490px;overflow:hidden;border:1px solid #b58b4366;border-radius:48% 48% 28px 28px;background:linear-gradient(145deg,#fff,#f6e8eb);box-shadow:var(--shadow)}
+.arch:before,.arch:after{position:absolute;right:30px;left:30px;height:7px;content:"";background:repeating-linear-gradient(90deg,var(--gold) 0 7px,transparent 7px 14px);opacity:.4}.arch:before{top:28px}.arch:after{bottom:28px}
+.arch>svg{position:absolute;width:245px;right:50%;bottom:45px;transform:translateX(50%);color:var(--p);opacity:.16}
+.status{position:absolute;z-index:2;top:50%;right:50%;width:285px;max-width:80%;display:grid;justify-items:center;padding:25px;transform:translate(50%,-50%);border:1px solid var(--line);border-radius:20px;background:#fffffff0;box-shadow:var(--shadow)}
+.status span{width:50px;height:50px;display:grid;place-items:center;border-radius:15px;background:var(--p);color:#fff;font-size:22px}.status b{margin-top:10px}.status small{color:var(--muted)}
+.tag{position:absolute;z-index:3;padding:10px 14px;border:1px solid var(--line);border-radius:12px;background:#fff;color:var(--p);box-shadow:0 10px 25px #36282512;font-size:.76rem;font-weight:800}.t1{top:110px;right:20px}.t2{bottom:85px;left:20px}
+
+/* Cards */
+.benefits{display:grid;grid-template-columns:repeat(4,1fr);gap:15px}.mini-card,.service-card,.review-card,.review-form,.address-card{padding:24px;border:1px solid var(--line);border-radius:var(--r);background:#fff;transition:.2s}
+.mini-card:hover,.service-card:hover{transform:translateY(-5px);border-color:#b58b4388;box-shadow:var(--shadow)}
+.mini-card i{width:47px;height:47px;display:grid;place-items:center;margin-bottom:17px;border-radius:14px;background:#f7e8eb;color:var(--p);font-style:normal;font-size:23px}.mini-card h3{margin-bottom:7px}.mini-card p{margin:0;color:var(--muted);font-size:.85rem}
+
+/* Search */
+.search-section{padding-bottom:45px}.search-panel{padding:clamp(25px,5vw,50px);border:1px solid var(--line);border-radius:30px;background:#fff;box-shadow:0 15px 45px #3628250d;text-align:center}
+.search-form{max-width:880px;display:grid;grid-template-columns:1fr auto;gap:9px;margin:23px auto 0}.search-box{position:relative}.search-box>span{position:absolute;right:17px;top:50%;transform:translateY(-50%);font-size:25px;color:var(--muted)}
+.search-box input{width:100%;min-height:56px;padding:10px 49px;border:1px solid var(--line);border-radius:14px;background:#fcfbf9;outline:0}.search-box input:focus{border-color:var(--p);box-shadow:0 0 0 4px #861b3212}
+.search-box button{position:absolute;left:11px;top:50%;width:32px;height:32px;transform:translateY(-50%);border:0;border-radius:8px;background:var(--soft);font-size:20px}
+.search-status,.results{max-width:880px;margin:10px auto 0;text-align:right}.search-status{min-height:20px;color:var(--muted);font-size:.82rem}
+.result{display:flex;align-items:center;justify-content:space-between;gap:15px;margin-top:9px;padding:14px 16px;border:1px solid var(--line);border-radius:13px}.result h3{margin:0}.result p{margin:0;color:var(--muted);font-size:.76rem}.result .btn{min-height:39px;padding:7px 13px;font-size:.75rem}.empty{padding:20px;border:1px dashed #d4c7b8;border-radius:13px;background:var(--soft);text-align:center}
+
+/* Services */
+.service-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:17px}.service-card{display:flex;flex-direction:column}.service-head{display:flex;align-items:center;gap:13px}.service-icon{width:46px;height:46px;display:grid;place-items:center;flex:none;border-radius:13px;background:#f7e8eb;color:var(--p);font-size:22px}.service-head h3{margin:0}
+.service-card>p{color:var(--muted);font-size:.83rem}.service-list{margin:0 0 22px;padding:0;list-style:none;columns:2;column-gap:20px}.service-list li{break-inside:avoid;margin-bottom:7px;color:#514a47;font-size:.79rem}.service-list li:before{content:"";width:5px;height:5px;display:inline-block;margin-left:7px;border-radius:50%;background:var(--gold)}.service-card .btn{margin-top:auto;align-self:start}
+.special{padding-top:30px}.special-box{padding:50px;border-radius:30px;background:var(--p);color:#fff}.heading.light p{color:#f0dfe3}.heading.light .kicker{color:#e7c783}.special-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.special-item{padding:17px;border:1px solid #ffffff24;border-radius:15px;background:#ffffff0c;cursor:pointer;transition:.2s}.special-item:hover{transform:translateY(-3px);border-color:#d8b56b;background:#ffffff16}.special-item span{display:block;color:#e5c170;font-size:20px}.special-item b{font-size:.87rem}
+
+/* Process/reviews */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:0;margin:0;padding:0;list-style:none}.steps li{position:relative;padding:10px 20px;text-align:center}.steps li:not(:last-child):after{position:absolute;top:29px;left:-25%;width:50%;content:"";border-top:1px dashed #c7aa76}.steps b{position:relative;z-index:2;width:48px;height:48px;display:grid;place-items:center;margin:0 auto 16px;border:1px solid #d8c49e;border-radius:50%;background:#fff;color:var(--p);font-size:18px}.steps h3{margin-bottom:7px}.steps p{color:var(--muted);font-size:.82rem}
+.review-layout{display:grid;grid-template-columns:1.2fr .8fr;gap:20px;align-items:start}.review-list{display:grid;grid-template-columns:repeat(2,1fr);gap:13px}.review-card h3{display:flex;justify-content:space-between;margin-bottom:8px}.review-card .rating{color:var(--gold);letter-spacing:1px}.review-card p{color:var(--muted);font-size:.84rem}.review-card time{color:#948b86;font-size:.72rem}
+.review-form{display:grid;gap:8px;box-shadow:var(--shadow)}.review-form h3{margin-bottom:4px}.review-form label,.review-form legend{font-size:.8rem;font-weight:700}.review-form input:not([type=radio]),.review-form textarea{width:100%;padding:11px 12px;border:1px solid var(--line);border-radius:11px;outline:0;resize:vertical}.review-form input:focus,.review-form textarea:focus{border-color:var(--p);box-shadow:0 0 0 3px #861b3210}.review-form fieldset{margin:4px 0;padding:0;border:0}.stars{display:flex;flex-direction:row-reverse;justify-content:flex-end}.stars input{position:absolute;opacity:0}.stars label{cursor:pointer;color:#d6cec4;font-size:28px}.stars label:hover,.stars label:hover~label,.stars input:checked~label{color:var(--gold)}#counter{color:var(--muted)}
+
+/* FAQ */
+.faq-list{border-top:1px solid var(--line)}.faq-item{border-bottom:1px solid var(--line)}.faq-question{width:100%;display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 5px;border:0;background:transparent;cursor:pointer;text-align:right;font-size:.91rem;font-weight:700}.faq-question:hover{color:var(--p)}.faq-sign{width:25px;height:25px;display:grid;place-items:center;flex:none;border-radius:50%;background:var(--soft);color:var(--p);font-size:18px}.faq-answer{overflow:hidden}.faq-answer p{margin:0;padding:0 5px 14px;color:var(--muted);font-size:.82rem}
+
+/* Contact */
+.contact-box{display:grid;grid-template-columns:.85fr 1.15fr;gap:45px;padding:clamp(28px,5vw,55px);border-radius:30px;background:var(--p);color:#fff}.contact-box .kicker{color:#e6c477}.contact-box>div>p{color:#f0dfe3}.selected{padding:10px 13px;border:1px solid #ffffff2b;border-radius:11px;background:#ffffff10}
+.contact-cards{display:grid;grid-template-columns:1fr 1fr;gap:11px}.phone{display:grid;padding:17px;border:1px solid #ffffff27;border-radius:15px;background:#ffffff0c;transition:.2s}.phone:hover{border-color:#e0be73;background:#ffffff16}.phone span{font-size:20px;color:#e3bd69}.phone small{color:#e8d8db}.phone b{font-size:1.05rem}
+.messenger{grid-column:1/-1;padding:19px;border-radius:17px;background:#fff;color:var(--text)}.messenger>div:first-of-type{display:flex;align-items:center;justify-content:space-between;gap:12px;margin:4px 0}.messenger button{cursor:pointer}.messenger>div:first-of-type button{padding:5px 11px;border:1px solid var(--line);border-radius:8px;background:var(--soft)}.messenger p{color:var(--muted);font-size:.75rem}
+.socials{display:flex;gap:8px;margin:13px 0}.socials a,.socials button{width:42px;height:42px;display:grid;place-items:center;border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--p);font-weight:900}.socials a:hover{border-color:var(--gold);transform:translateY(-2px)}.socials button{opacity:.58}.white-btn{width:100%;background:var(--p);color:#fff}
+
+/* Address/footer */
+.address-grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:20px}.address-card address{margin:18px 0;font-size:1.08rem;font-weight:800}.address-card p{color:var(--muted)}
+.map{min-height:310px;display:grid;place-content:center;justify-items:center;overflow:hidden;border:1px solid var(--line);border-radius:var(--r);background-color:var(--soft);background-image:linear-gradient(#d8d0c633 1px,transparent 1px),linear-gradient(90deg,#d8d0c633 1px,transparent 1px);background-size:35px 35px}.map span{font-size:55px;color:var(--p)}.map small{color:var(--muted)}
+.final-cta{padding:55px 0}.cta-box{display:flex;align-items:center;justify-content:space-between;gap:25px;padding:32px 38px;border:1px solid #e2d3c2;border-radius:22px;background:#f6eee5}.cta-box h2{font-size:1.65rem}.cta-box p{margin:0;color:var(--muted)}
+footer{padding-top:60px;border-top:1px solid var(--line);background:#f5f1ea}.footer-grid{display:grid;grid-template-columns:1.5fr repeat(3,1fr);gap:35px}.footer-grid>div{display:flex;flex-direction:column;align-items:start;gap:8px}.footer-grid p{max-width:330px;color:var(--muted)}.footer-grid h3{margin-bottom:5px}.footer-grid a:not(.brand),.footer-grid address{color:var(--muted);font-size:.82rem}.footer-grid a:hover{color:var(--p)}.copyright{margin-top:45px;padding:20px 0;border-top:1px solid var(--line);color:var(--muted);font-size:.78rem}
+.top{position:fixed;z-index:500;left:20px;bottom:20px;width:45px;height:45px;border:1px solid var(--line);border-radius:13px;background:#fff;color:var(--p);box-shadow:var(--shadow);cursor:pointer}.toast{position:fixed;z-index:3000;right:50%;bottom:25px;max-width:calc(100% - 30px);padding:10px 18px;transform:translate(50%,30px);border-radius:10px;background:#292321;color:#fff;opacity:0;visibility:hidden;transition:.25s}.toast.show{transform:translate(50%,0);opacity:1;visibility:visible}
+.reveal{opacity:0;transform:translateY(18px);transition:opacity .6s,transform .6s}.reveal.visible{opacity:1;transform:none}.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap}
+
+@media(max-width:1000px){
+.desktop-menu{display:none}.hamburger{display:grid}.head-cta{margin-right:auto}
+.hero-grid{grid-template-columns:1fr 1fr;gap:30px}.benefits{grid-template-columns:repeat(2,1fr)}
+.special-grid{grid-template-columns:repeat(2,1fr)}.review-layout{grid-template-columns:1fr}
+.footer-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media(max-width:760px){
+.section{padding:62px 0}.compact{padding:50px 0}.heading{display:block}.heading>p{margin-top:10px}
+.head-cta{display:none}.hero{min-height:auto;padding-top:62px}.hero-grid{grid-template-columns:1fr}.hero-art{min-height:400px}.arch{min-height:400px}
+.benefits,.service-grid,.review-list,.address-grid{grid-template-columns:1fr}.service-list{columns:1}
+.search-form{grid-template-columns:1fr}.search-form>.btn{width:100%}
+.special-box{padding:30px 20px}.steps{grid-template-columns:1fr 1fr;gap:25px 0}.steps li:after{display:none}
+.contact-box{grid-template-columns:1fr;gap:25px}.contact-cards{grid-template-columns:1fr}.messenger{grid-column:auto}
+.cta-box{display:block;text-align:center}.cta-box .btn{margin-top:18px}.footer-grid{grid-template-columns:1fr 1fr}
+}
+@media(max-width:480px){
+body{font-size:14px}.container{width:min(calc(100% - 24px),var(--container))}
+.brand small{display:none}.hero-art{min-height:350px}.arch{min-height:350px}.status{padding:20px}.tag{display:none}
+.benefits,.special-grid,.steps,.footer-grid{grid-template-columns:1fr}.steps li{padding:5px 10px}
+.result{align-items:start;flex-direction:column}.result .btn{width:100%}
+.service-card,.mini-card,.review-form,.review-card{padding:20px}.contact-box{padding:25px 18px}
+}
+@media(prefers-reduced-motion:reduce){
+html{scroll-behavior:auto},:before,*:after{animation:none!important;transition:none!important}.reveal{opacity:1;transform:none}
+}
+
+این برای کجاس خلاصه بگو
+│
+├── js/
+│   └── main.js "use strict";
+
+const categories = [
+{
+title: "خدمات قضایی و حقوقی",
+icon: "⚖",
+description: "خدمات مرتبط با ثنا، پرونده‌های قضایی و درخواست‌های حقوقی.",
+services: [
+["دریافت ابلاغیه و اطلاعات پرونده", ["ابلاغیه","پرونده","ثنا","دادگاه"]],
+["گواهی عدم سوءپیشینه", ["سوءپیشینه","عدم سو پیشینه","گواهی"]],
+["دریافت نوبت دادگاه", ["نوبت","دادگاه","قضایی"]],
+["دریافت اطلاعات ثنا", ["ثنا","قوه قضاییه"]],
+["درخواست انحصار وراثت", ["ارث","وراثت","انحصار وراثت"]],
+["خدمات حقوقی", ["حقوقی","قانونی","مشاوره"]],
+["گذرنامه زیارتی", ["گذرنامه","زیارتی","کربلا"]]
+]
+},
+{
+title: "خدمات خودرو و راهور",
+icon: "◈",
+description: "ثبت‌نام‌ها، نوبت‌دهی و خدمات اینترنتی خودرو و راهور.",
+services: [
+["ثبت‌نام سخا", ["سخا","پلیس","راهور"]],
+["نوبت تعویض پلاک", ["پلاک","تعویض پلاک","نوبت"]],
+["مدارک المثنی و خدمات مرتبط", ["المثنی","مدارک خودرو"]],
+["ثبت‌نام کارت سوخت", ["کارت سوخت","بنزین"]],
+["پرداخت بدهی‌های خودرو", ["بدهی","خلافی","عوارض","خودرو"]]
+]
+},
+{
+title: "خدمات مسکن و املاک",
+icon: "⌂",
+description: "ثبت اطلاعات ملک، اقامتگاه، اجاره و احراز نشانی.",
+services: [
+["ثبت اقامتگاه و املاک تحت مالکیت", ["اقامتگاه","املاک","ملک","اسکان"]],
+["ثبت و دریافت کد رهگیری اجاره", ["اجاره","کد رهگیری","قرارداد"]],
+["تأییدیه کدپستی", ["کدپستی","پست","تاییدیه"]],
+["احراز نشانی", ["نشانی","آدرس","احراز"]]
+]
+},
+{
+title: "خدمات آموزشی و دانش‌آموزی",
+icon: "◫",
+description: "ثبت‌نام مدارس، دانشگاه، کنکور و امور سوابق تحصیلی.",
+services: [
+["پیش‌ثبت‌نام مدارس", ["مدرسه","مدارس","دانش آموز","مای مدیو"]],
+["ثبت‌نام کتاب‌های درسی", ["کتاب","درسی","دانش آموز"]],
+["ثبت‌نام کنکور", ["کنکور","سنجش","آزمون"]],
+["تأیید سوابق تحصیلی", ["سوابق","تحصیلی","دیپلم"]],
+["دریافت تأییدیه تحصیلی", ["تاییدیه","تحصیلی"]],
+["پذیرش دانشگاه آزاد بر اساس سوابق تحصیلی", ["دانشگاه آزاد","پذیرش","بدون کنکور"]],
+["ثبت‌نام دانشگاه", ["دانشگاه","دانشجو","ثبت نام"]]
+]
+},
+{
+title: "خدمات مالی و اداری",
+icon: "▤",
+description: "ثبت درخواست وام، خدمات سرمایه‌گذاری و امور بیمه.",
+services: [
+["ثبت‌نام وام ودیعه", ["وام","ودیعه","مسکن"]],
+["ثبت‌نام وام ازدواج", ["وام","ازدواج"]],
+["ثبت‌نام وام فرزندآوری", ["وام","فرزندآوری","فرزند"]],
+["ثبت‌نام سجام", ["سجام","بورس","سرمایه"]],
+["امور بیمه تأمین اجتماعی", ["بیمه","تامین اجتماعی","سوابق بیمه"]],
+["امور بیمه سلامت", ["بیمه سلامت","سلامت"]]
+]
+},
+{
+title: "خدمات اصناف و کسب‌وکار",
+icon: "▦",
+description: "امور مالیاتی و ثبت، دریافت یا تمدید مجوزهای صنفی.",
+services: [
+["ثبت‌نام و دریافت کد مالیاتی", ["مالیات","کد مالیاتی","پرونده مالیاتی"]],
+["ثبت‌نام پروانه کسب", ["پروانه کسب","جواز","صنف"]],
+["تمدید پروانه کسب", ["تمدید","پروانه کسب","جواز"]]
+]
+},
+{
+title: "خدمات چاپ و تایپ",
+icon: "▣",
+description: "چاپ، صحافی، طراحی و تایپ فایل‌ها با کیفیت مناسب.",
+services: [
+["چاپ و فنری جزوه", ["چاپ","فنری","جزوه","صحافی"]],
+["چاپ تراکت", ["تراکت","تبلیغات","چاپ"]],
+["چاپ کارت ویزیت", ["کارت ویزیت","چاپ"]],
+["چاپ عکس", ["عکس","چاپ عکس"]],
+["تایپ", ["تایپ","متن","فارسی"]]
+]
+}
+];
+
+const specialistServices = [
+["طراحی سایت",["وبسایت","سایت","طراحی وب"]],
+["طراحی کارت ویزیت",["کارت ویزیت","طراحی"]],
+["طراحی پوسترهای کاری و تبلیغاتی",["پوستر","تبلیغات","بنر"]],
+["ارائه PowerPoint",["پاورپوینت","powerpoint","ارائه"]],
+["خدمات Word",["ورد","word","تایپ"]],
+["خدمات Excel",["اکسل","excel","جدول"]],
+["رزومه‌نویسی حرفه‌ای",["رزومه","استخدام","cv"]]
+];
+
+const serviceData = [
+...categories.flatMap(category =>
+category.services.map(([title, keywords]) => ({
+title,
+category: category.title,
+keywords,
+description: category.description
+}))
+),
+...specialistServices.map(([title, keywords]) => ({
+title,
+category: "خدمات تخصصی بتیس",
+keywords,
+description: "خدمات طراحی و آماده‌سازی حرفه‌ای فایل‌های دیجیتال."
+}))
+];
+
+const faqs = [
+["آیا برای دریافت خدمات بتیس نیاز به مراجعه حضوری دارم؟","خیر. بیشتر خدمات بتیس به‌صورت غیرحضوری انجام می‌شود و می‌توانید درخواست خود را از طریق تماس یا پیام‌رسان‌ها ارسال کنید."],
+["چگونه می‌توانم درخواست خود را ثبت کنم؟","خدمت موردنظر را در سایت پیدا کنید و از طریق شماره‌های تماس یا آیدی پیام‌رسان بتیس درخواست خود را ارسال کنید. کارشناسان بتیس شما را راهنمایی می‌کنند."],
+["مدارک موردنیاز را چگونه ارسال کنم؟","پس از مشخص شدن نوع خدمت، مدارک لازم به شما اعلام می‌شود و می‌توانید طبق راهنمایی کارشناسان آن‌ها را غیرحضوری ارسال کنید."],
+["هزینه انجام خدمات چقدر است؟","هزینه با توجه به نوع درخواست، مراحل انجام و هزینه سامانه مربوطه متفاوت است. پیش از انجام کار، هزینه به شما اعلام می‌شود."],
+["آیا قبل از انجام کار می‌توانم مشاوره بگیرم؟","بله. اگر نمی‌دانید به چه خدمتی نیاز دارید، برای دریافت راهنمایی با بتیس تماس بگیرید."],
+["آیا می‌توانم وضعیت انجام درخواست خود را پیگیری کنم؟","بله. پس از ثبت درخواست می‌توانید از طریق راه ارتباطی تعیین‌شده وضعیت انجام کار را پیگیری کنید."],
+["بتیس چه خدماتی ارائه می‌دهد؟","خدمات قضایی و ثنا، خودرو و راهور، املاک، آموزشی، مالی، اداری، اصناف، چاپ، تایپ، طراحی سایت و فایل‌های Word، Excel و PowerPoint ارائه می‌شود."],
+["آیا ثبت‌نام‌ها و خدمات اینترنتی با اطلاعات خودم انجام می‌شود؟","بله. مراحل خدمت بر اساس اطلاعات و مدارکی که شما ارائه می‌کنید انجام می‌شود."],
+["آیا بتیس خدمات چاپ و تایپ هم انجام می‌دهد؟","بله. چاپ و فنری جزوه، تراکت، کارت ویزیت، عکس و خدمات تایپ ارائه می‌شود."],
+["آیا بتیس خدمات طراحی هم انجام می‌دهد؟","بله. طراحی سایت، کارت ویزیت، پوستر و تهیه فایل‌های PowerPoint، Word، Excel و رزومه حرفه‌ای انجام می‌شود."],
+["چگونه با بتیس تماس بگیرم؟","با شماره‌های 09917355386 و 09032520602 تماس بگیرید یا از طریق آیدی @Betis_Online پیام ارسال کنید."],
+["آدرس مرکز بتیس کجاست؟","شهرک پرواز، بعد از کوچه ۱۵، داخل بازارچه. برای بسیاری از خدمات نیازی به مراجعه حضوری نیست."],
+["اگر خدمت موردنظر من در سایت نبود چه کار کنم؟","با بتیس تماس بگیرید. ممکن است امکان انجام یا راهنمایی درباره آن خدمت وجود داشته باشد."]
+];
+
+const $ = selector => document.querySelector(selector);
+const $$ = selector => [...document.querySelectorAll(selector)];
+const toFa = value => String(value).replace(/\d/g, n => "۰۱۲۳۴۵۶۷۸۹"[n]);
+const normalize = value => String(value).toLowerCase().trim()
+.replace(/ي/g,"ی").replace(/ك/g,"ک").replace(/‌/g," ")
+.replace(/[آأإ]/g,"ا").replace(/\s+/g," ");
+
+function toast(message) {
+const element = $("#toast");
+element.textContent = message;
+element.classList.add("show");
+clearTimeout(toast.timer);
+toast.timer = setTimeout(() => element.classList.remove("show"), 2600);
+}
+
+function requestService(title) {
+$("#selectedName").textContent = title;
+$("#selectedService").hidden = false;
+$("#contact").scrollIntoView({behavior:"smooth"});
+history.replaceState(null, "", "#contact");
+}
+
+function renderServices() {
+$("#serviceGrid").innerHTML = categories.map(category =>   <article class="service-card reveal">   <div class="service-head">   <span class="service-icon" aria-hidden="true">${category.icon}</span>   <h3>${category.title}</h3>   </div>   <p>${category.description}</p>   <ul class="service-list">   ${category.services.map(service =><li>${service[0]}</li>).join("")}   </ul>   <button class="btn secondary request-btn" data-service="${category.title}">درخواست خدمت</button>   </article>   ).join("");
+
+$("#specialGrid").innerHTML = specialistServices.map(service =>   <button class="special-item" data-service="${service[0]}">   <span aria-hidden="true">◆</span><b>${service[0]}</b>   </button>  ).join("");
+}
+
+function renderFaqs() {
+$("#faqList").innerHTML = faqs.map((faq,index) =>   <article class="faq-item">   <h3>   <button class="faq-question" aria-expanded="false"   aria-controls="faq-a-${index}" id="faq-q-${index}">   <span>${faq[0]}</span><span class="faq-sign" aria-hidden="true">+</span>   </button>   </h3>   <div class="faq-answer" id="faq-a-${index}" role="region"   aria-labelledby="faq-q-${index}" hidden><p>${faq[1]}</p></div>   </article>  ).join("");
+}
+
+function renderResults(results) {
+const output = $("#searchResults");
+if (!results.length) {
+output.innerHTML = <div class="empty">خدمت موردنظر پیدا نشد. برای راهنمایی بیشتر با بتیس تماس بگیرید.<br><a href="#contact"><b>ارتباط با بتیس</b></a></div>;
+$("#searchStatus").textContent = "";
+return;
+}
+
+$("#searchStatus").textContent = ${toFa(results.length)} نتیجه پیدا شد.;
+output.innerHTML = results.slice(0,10).map(service =>   <article class="result">   <div><h3>${service.title}</h3><p>${service.category}</p></div>   <button class="btn secondary request-btn" data-service="${service.title}">درخواست خدمت</button>   </article>  ).join("");
+}
+
+function searchServices() {
+const query = normalize($("#searchInput").value);
+$("#clearSearch").hidden = !query;
+
+if (!query) {
+$("#searchResults").innerHTML = "";
+$("#searchStatus").textContent = "";
+return;
+}
+
+const words = query.split(" ");
+const results = serviceData.filter(service => {
+const haystack = normalize([
+service.title,
+service.category,
+service.description,
+...service.keywords
+].join(" "));
+return words.every(word => haystack.includes(word));
+});
+
+renderResults(results);
+}
+
+const approvedReviews = [
+{name:"مریم احمدی", rating:5, text:"برای ثبت‌نام دانشگاه راهنمایی خیلی خوبی دریافت کردم و کارم سریع انجام شد.", date:"۱۴۰۵/۰۴/۱۸"},
+{name:"علی رضایی", rating:5, text:"نوبت تعویض پلاک را بدون مراجعه و با پیگیری مناسب برایم انجام دادند.", date:"۱۴۰۵/۰۳/۲۹"},
+{name:"سارا محمدی", rating:4, text:"پاسخگویی محترمانه بود و هزینه هم قبل از شروع کار اعلام شد.", date:"۱۴۰۵/۰۳/۱۲"}
+];
+
+function renderReviews() {
+$("#reviewList").innerHTML = approvedReviews.map(review =>   <article class="review-card">   <h3><span>${review.name}</span><span class="rating" aria-label="${review.rating} از ۵">${"★".repeat(review.rating)}${"☆".repeat(5-review.rating)}</span></h3>   <p>${review.text}</p><time>${review.date}</time>   </article>  ).join("");
+}
+
+function setupReviewForm() {
+const form = $("#reviewForm");
+const text = $("#reviewText");
+
+text.addEventListener("input", () => {
+$("#counter").textContent = ${toFa(text.value.length)} از ۵۰۰;
+});
+
+form.addEventListener("submit", event => {
+event.preventDefault();
+
+const name = $("#reviewName").value.trim();  
+const body = text.value.trim();  
+const rating = form.querySelector("[name=rating]:checked");  
+
+if (name.length < 2) return toast("لطفاً نام خود را وارد کنید.");  
+if (!rating) return toast("لطفاً امتیاز خود را انتخاب کنید.");  
+if (body.length < 5) return toast("متن نظر باید حداقل ۵ نویسه باشد.");  
+
+const button = $("#reviewSubmit");  
+button.disabled = true;  
+button.textContent = "در حال ثبت...";  
+
+const pending = JSON.parse(localStorage.getItem("betis_pending_reviews") || "[]");  
+pending.push({  
+  name,  
+  text: body,  
+  rating: Number(rating.value),  
+  date: new Date().toISOString(),  
+  status: "pending"  
+});  
+localStorage.setItem("betis_pending_reviews", JSON.stringify(pending));  
+
+setTimeout(() => {  
+  form.reset();  
+  $("#counter").textContent = "۰ از ۵۰۰";  
+  button.disabled = false;  
+  button.textContent = "ثبت نظر";  
+  toast("نظر شما ثبت شد و پس از تأیید نمایش داده می‌شود ✓");  
+}, 550);
+
+});
+}
+
+function setupMenu() {
+const button = $("#menuBtn");
+const menu = $("#mobileMenu");
+
+const close = () => {
+menu.hidden = true;
+button.classList.remove("open");
+button.setAttribute("aria-expanded","false");
+document.body.classList.remove("menu-open");
+};
+
+button.addEventListener("click", () => {
+const open = menu.hidden;
+menu.hidden = !open;
+button.classList.toggle("open",open);
+button.setAttribute("aria-expanded",String(open));
+document.body.classList.toggle("menu-open",open);
+});
+
+$$("#mobileMenu a").forEach(link => link.addEventListener("click",close));
+window.addEventListener("resize", () => {
+if (innerWidth > 1000) close();
+});
+}
+
+function setupFaq() {
+$("#faqList").addEventListener("click", event => {
+const button = event.target.closest(".faq-question");
+if (!button) return;
+
+const wasOpen = button.getAttribute("aria-expanded") === "true";  
+
+
+$$(".faq-question").forEach(item => {  
+  item.setAttribute("aria-expanded","false");  
+  item.querySelector(".faq-sign").textContent = "+";  
+  $("#" + item.getAttribute("aria-controls")).hidden = true;  
+});  
+
+if (!wasOpen) {  
+  button.setAttribute("aria-expanded","true");  
+  button.querySelector(".faq-sign").textContent = "−";  
+  $("#" + button.getAttribute("aria-controls")).hidden = false;  
+}
+
+});
+}
+
+function setupGlobalEvents() {
+document.addEventListener("click", event => {
+const serviceButton = event.target.closest("[data-service]");
+if (serviceButton) requestService(serviceButton.dataset.service);
+
+const unavailable = event.target.closest("[data-unavailable]");  
+if (unavailable) toast(`لینک واقعی ${unavailable.dataset.unavailable} هنوز ثبت نشده است.`);
+
+});
+
+$("#searchForm").addEventListener("submit", event => {
+event.preventDefault();
+searchServices();
+});
+
+$("#searchInput").addEventListener("input", searchServices);
+$("#clearSearch").addEventListener("click", () => {
+$("#searchInput").value = "";
+searchServices();
+$("#searchInput").focus();
+});
+
+$("#copyId").addEventListener("click", async () => {
+try {
+await navigator.clipboard.writeText("@Betis_Online");
+toast("آیدی کپی شد ✓");
+} catch {
+const area = document.createElement("textarea");
+area.value = "@Betis_Online";
+document.body.append(area);
+area.select();
+document.execCommand("copy");
+area.remove();
+toast("آیدی کپی شد ✓");
+}
+});
+
+const backTop = $("#backTop");
+backTop.addEventListener("click", () => scrollTo({top:0,behavior:"smooth"}));
+
+window.addEventListener("scroll", () => {
+$("#header").classList.toggle("scrolled", scrollY > 15);
+backTop.hidden = scrollY < 550;
+}, {passive:true});
+}
+
+function setupReveal() {
+if (matchMedia("(prefers-reduced-motion: reduce)").matches) {
+
+$$(".reveal").forEach(item => item.classList.add("visible"));  
+return;
+
+}
+
+const observer = new IntersectionObserver(entries => {
+entries.forEach(entry => {
+if (entry.isIntersecting) {
+entry.target.classList.add("visible");
+observer.unobserve(entry.target);
+}
+});
+}, {threshold:.1, rootMargin:"0px 0px -30px"});
+
+$$(".reveal").forEach(item => observer.observe(item));
+}
+
+renderServices();
+renderFaqs();
+renderReviews();
+setupMenu();
+setupFaq();
+setupReviewForm();
+setupGlobalEvents();
+setupReveal();
+│
+└── assets/
+    ├── images/
+    └── icons/
